@@ -28,7 +28,7 @@ The primary objective is to identify potentially suspicious network behaviour, c
 
 ## Technical Environment
 
-\- Microsoft Windows
+- Microsoft Windows
 
 \- Wireshark
 
