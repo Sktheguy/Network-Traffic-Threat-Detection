@@ -1,0 +1,63 @@
+# Network Traffic Analysis and Threat Detection
+# Public SOC portfolio repository
+
+# Raw network packet captures
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+*.etl
+
+# Windows event logs and diagnostic dumps
+*.evtx
+*.evt
+*.log
+*.dmp
+
+# Credentials and sensitive configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Private and unsanitised evidence
+private/
+raw/
+captures/
+backups/
+evidence/raw/
+evidence/private/
+evidence/unsanitised/
+evidence/unsanitized/
+
+# Archives and temporary files
+*.zip
+*.7z
+*.rar
+*.tmp
+*.temp
+*.bak
+*.old
+*.swp
+*~
+
+# Windows and operating system artefacts
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Development environment settings
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Preserve reviewed portfolio deliverables
+# Markdown, PowerShell, CSV and sanitised images
+# are intentionally not excluded.
