@@ -18,29 +18,29 @@ No confirmed endpoint compromise was established within the defined investigatio
 
 ## 2. Investigation Objectives
 
-\- Enrich network observations with external threat intelligence.
+- Enrich network observations with external threat intelligence.
 
-\- Investigate external IP address reputation.
+- Investigate external IP address reputation.
 
-\- Identify associated autonomous systems and network infrastructure.
+- Identify associated autonomous systems and network infrastructure.
 
-\- Examine relationships between network infrastructure and detected malware files.
+- Examine relationships between network infrastructure and detected malware files.
 
-\- Interpret malware classification information.
+- Interpret malware classification information.
 
-\- Extract and investigate a selected SHA-256 indicator.
+- Extract and investigate a selected SHA-256 indicator.
 
-\- Conduct process-based and filename-based IOC hunting.
+- Conduct process-based and filename-based IOC hunting.
 
-\- Perform cryptographic hash comparisons.
+- Perform cryptographic hash comparisons.
 
-\- Verify executable digital signatures.
+- Verify executable digital signatures.
 
-\- Assess endpoint antivirus protection.
+- Assess endpoint antivirus protection.
 
-\- Establish evidence-based security dispositions.
+- Establish evidence-based security dispositions.
 
-\- Document investigation limitations and escalation criteria.
+- Document investigation limitations and escalation criteria.
 
 ## 3. Technical Environment
 
@@ -66,21 +66,21 @@ Cyber Threat Intelligence provides contextual information about potential threat
 
 Threat intelligence can support security operations through:
 
-\- Alert enrichment.
+- Alert enrichment.
 
-\- Indicator validation.
+- Indicator validation.
 
-\- Incident prioritisation.
+- Incident prioritisation.
 
-\- Infrastructure attribution.
+- Infrastructure attribution.
 
-\- Malware classification.
+- Malware classification.
 
-\- Threat hunting.
+- Threat hunting.
 
-\- Detection engineering.
+- Detection engineering.
 
-\- Incident response decision-making.
+- Incident response decision-making.
 
 Threat intelligence findings require contextual interpretation.
 
@@ -109,33 +109,33 @@ No individual indicator was treated as sufficient proof of compromise.
 
 The investigation followed a structured analytical process.
 
-1\. Identify network communication requiring additional investigation.
+1. Identify network communication requiring additional investigation.
 
-2\. Isolate the relevant external destination.
+2. Isolate the relevant external destination.
 
-3\. Retrieve external IP reputation information.
+3. Retrieve external IP reputation information.
 
-4\. Identify infrastructure ownership and autonomous system information.
+4. Identify infrastructure ownership and autonomous system information.
 
-5\. Examine related file intelligence.
+5. Examine related file intelligence.
 
-6\. Select a relevant malware indicator.
+6. Select a relevant malware indicator.
 
-7\. Investigate malware classification information.
+7. Investigate malware classification information.
 
-8\. Search the local endpoint for matching process names.
+8. Search the local endpoint for matching process names.
 
-9\. Search selected filesystem locations for matching filenames.
+9. Search selected filesystem locations for matching filenames.
 
-10\. Calculate SHA-256 hashes for selected local executables.
+10. Calculate SHA-256 hashes for selected local executables.
 
-11\. Compare calculated hashes against the selected indicator.
+11. Compare calculated hashes against the selected indicator.
 
-12\. Assess endpoint protection status.
+12. Assess endpoint protection status.
 
-13\. Evaluate evidence gaps and alternative explanations.
+13. Evaluate evidence gaps and alternative explanations.
 
-14\. Assign a proportionate security disposition.
+14. Assign a proportionate security disposition.
 
 ## 7. External Infrastructure Investigation
 
@@ -312,15 +312,15 @@ VirusTotal displayed malware classification information associated with the sele
 
 Observed classification labels included:
 
-\- Trojan.
+- Trojan.
 
-\- Dropper.
+- Dropper.
 
-\- KillMBR.
+- KillMBR.
 
-\- Killer.
+- Killer.
 
-\- Gil.
+- Gil.
 
 These labels represent security vendor classification information.
 
@@ -334,15 +334,15 @@ KillMBR-related malware classifications may indicate destructive capabilities in
 
 Potential impacts associated with such behaviour may include:
 
-\- Operating system boot failure.
+- Operating system boot failure.
 
-\- Loss of system availability.
+- Loss of system availability.
 
-\- Disk structure corruption.
+- Disk structure corruption.
 
-\- Business interruption.
+- Business interruption.
 
-\- Data recovery requirements.
+- Data recovery requirements.
 
 These impacts describe potential malware capabilities rather than observed effects on the investigated workstation.
 
@@ -421,15 +421,15 @@ Selected filesystem locations were examined for the known executable filename.
 
 The investigation included:
 
-\- Downloads.
+- Downloads.
 
-\- Desktop.
+- Desktop.
 
-\- Local application data.
+- Local application data.
 
-\- Roaming application data.
+- Roaming application data.
 
-\- Temporary files.
+- Temporary files.
 
 Recursive filename searches were performed using Windows PowerShell.
 
@@ -458,11 +458,11 @@ Selected executable files were examined using cryptographic hash comparison.
 
 The search focused on executable files located within:
 
-\- Downloads.
+- Downloads.
 
-\- Desktop.
+- Desktop.
 
-\- Temporary files.
+- Temporary files.
 
 The PowerShell Get-FileHash cmdlet was used to calculate SHA-256 values.
 
@@ -562,9 +562,9 @@ Windows Security Center information was examined to identify registered antiviru
 
 The investigation identified:
 
-\- Microsoft Defender Antivirus.
+- Microsoft Defender Antivirus.
 
-\- McAfee endpoint protection.
+- McAfee endpoint protection.
 
 The registration of multiple security products required additional examination to determine which product was providing active real-time protection.
 
@@ -657,43 +657,43 @@ Threat intelligence information was evaluated according to its relevance and evi
 
 Direct observations included:
 
-\- Captured network packets.
+- Captured network packets.
 
-\- Observed external destination addresses.
+- Observed external destination addresses.
 
-\- Current running process information.
+- Current running process information.
 
-\- Calculated local file hashes.
+- Calculated local file hashes.
 
-\- Executable signature status.
+- Executable signature status.
 
-\- Reported endpoint security product configuration.
+- Reported endpoint security product configuration.
 
 ### 26.2 External Intelligence
 
 External intelligence included:
 
-\- VirusTotal IP reputation information.
+- VirusTotal IP reputation information.
 
-\- Autonomous system information.
+- Autonomous system information.
 
-\- Communicating file relationships.
+- Communicating file relationships.
 
-\- Security vendor malware classifications.
+- Security vendor malware classifications.
 
-\- Community reputation scores.
+- Community reputation scores.
 
 ### 26.3 Analytical Hypotheses
 
 Analytical hypotheses included:
 
-\- Possible data exfiltration associated with asymmetric traffic.
+- Possible data exfiltration associated with asymmetric traffic.
 
-\- Probable QUIC communication.
+- Probable QUIC communication.
 
-\- Potential destructive malware capabilities.
+- Potential destructive malware capabilities.
 
-\- Proposed MITRE ATT&CK technique mapping.
+- Proposed MITRE ATT&CK technique mapping.
 
 Analytical hypotheses were not presented as confirmed incidents.
 
@@ -707,19 +707,19 @@ The selected external network communications contained characteristics warrantin
 
 However, the available evidence did not establish:
 
-\- A direct relationship between the captured communications and the selected malware executable.
+- A direct relationship between the captured communications and the selected malware executable.
 
-\- Execution of the selected malware sample.
+- Execution of the selected malware sample.
 
-\- An exact malware hash match within the examined local files.
+- An exact malware hash match within the examined local files.
 
-\- Confirmed malicious command-and-control activity.
+- Confirmed malicious command-and-control activity.
 
-\- Confirmed destructive disk activity.
+- Confirmed destructive disk activity.
 
-\- Confirmed unauthorised data transfer.
+- Confirmed unauthorised data transfer.
 
-\- Confirmed endpoint compromise.
+- Confirmed endpoint compromise.
 
 ### 27.2 Final Disposition
 
@@ -737,23 +737,23 @@ This disposition does not represent a comprehensive endpoint security clearance.
 
 Further incident investigation would be appropriate if additional evidence established:
 
-\- An exact match to a known malicious file hash.
+- An exact match to a known malicious file hash.
 
-\- Execution of a confirmed malicious executable.
+- Execution of a confirmed malicious executable.
 
-\- Unexpected process creation associated with suspicious network activity.
+- Unexpected process creation associated with suspicious network activity.
 
-\- Repeated communications with independently confirmed malicious infrastructure.
+- Repeated communications with independently confirmed malicious infrastructure.
 
-\- Endpoint protection alerts associated with the investigated activity.
+- Endpoint protection alerts associated with the investigated activity.
 
-\- Unauthorised access to sensitive information.
+- Unauthorised access to sensitive information.
 
-\- Confirmed destructive disk modifications.
+- Confirmed destructive disk modifications.
 
-\- Corroborated data exfiltration indicators.
+- Corroborated data exfiltration indicators.
 
-\- Evidence of persistence or unauthorised privilege escalation.
+- Evidence of persistence or unauthorised privilege escalation.
 
 Escalation decisions should consider the reliability, relevance and independence of the supporting evidence.
 
@@ -784,115 +784,115 @@ Original packet captures and unsanitised screenshots are excluded from public di
 
 ## 30. Investigation Limitations
 
-\- Threat intelligence results represent historical observations.
+- Threat intelligence results represent historical observations.
 
-\- External infrastructure reputation may change over time.
+- External infrastructure reputation may change over time.
 
-\- Shared infrastructure relationships do not establish direct malicious communication.
+- Shared infrastructure relationships do not establish direct malicious communication.
 
-\- Malware classification was based on external vendor information.
+- Malware classification was based on external vendor information.
 
-\- The selected malware sample was not downloaded or executed.
+- The selected malware sample was not downloaded or executed.
 
-\- Static malware reverse engineering was not performed.
+- Static malware reverse engineering was not performed.
 
-\- Dynamic malware analysis was not performed.
+- Dynamic malware analysis was not performed.
 
-\- MITRE ATT&CK mapping remained hypothetical.
+- MITRE ATT&CK mapping remained hypothetical.
 
-\- Process inspection represented a current-state observation.
+- Process inspection represented a current-state observation.
 
-\- Filename searches covered selected locations only.
+- Filename searches covered selected locations only.
 
-\- Filesystem access errors were suppressed.
+- Filesystem access errors were suppressed.
 
-\- Only four executable files were hashed.
+- Only four executable files were hashed.
 
-\- Modified malware variants were not covered by exact hash comparison.
+- Modified malware variants were not covered by exact hash comparison.
 
-\- Memory forensics was not performed.
+- Memory forensics was not performed.
 
-\- Comprehensive persistence hunting was not performed.
+- Comprehensive persistence hunting was not performed.
 
-\- Historical process attribution remained incomplete.
+- Historical process attribution remained incomplete.
 
-\- Comprehensive antivirus detection history was unavailable.
+- Comprehensive antivirus detection history was unavailable.
 
-\- Antivirus effectiveness was not independently tested.
+- Antivirus effectiveness was not independently tested.
 
-\- No automated threat intelligence ingestion pipeline was implemented.
+- No automated threat intelligence ingestion pipeline was implemented.
 
-\- No production SIEM integration was implemented.
+- No production SIEM integration was implemented.
 
 Negative findings must be interpreted within these investigation boundaries.
 
 ## 31. Recommendations
 
-1\. Establish repeatable threat intelligence enrichment procedures.
+1. Establish repeatable threat intelligence enrichment procedures.
 
-2\. Record indicator collection timestamps and intelligence sources.
+2. Record indicator collection timestamps and intelligence sources.
 
-3\. Correlate infrastructure reputation with independent network behaviour.
+3. Correlate infrastructure reputation with independent network behaviour.
 
-4\. Maintain timestamped endpoint process and connection telemetry.
+4. Maintain timestamped endpoint process and connection telemetry.
 
-5\. Expand authorised IOC hunting coverage.
+5. Expand authorised IOC hunting coverage.
 
-6\. Record inaccessible filesystem locations during future investigations.
+6. Record inaccessible filesystem locations during future investigations.
 
-7\. Combine exact hash matching with behavioural detection techniques.
+7. Combine exact hash matching with behavioural detection techniques.
 
-8\. Investigate suspicious executable signatures within their operational context.
+8. Investigate suspicious executable signatures within their operational context.
 
-9\. Review endpoint security product detection histories where available.
+9. Review endpoint security product detection histories where available.
 
-10\. Establish documented incident escalation criteria.
+10. Establish documented incident escalation criteria.
 
-11\. Introduce threat intelligence enrichment into future SIEM workflows.
+11. Introduce threat intelligence enrichment into future SIEM workflows.
 
-12\. Develop automated IOC comparison capabilities.
+12. Develop automated IOC comparison capabilities.
 
-13\. Maintain secure and privacy-aware evidence retention.
+13. Maintain secure and privacy-aware evidence retention.
 
-14\. Avoid unnecessary blocking of shared service infrastructure.
+14. Avoid unnecessary blocking of shared service infrastructure.
 
-15\. Reassess investigative dispositions when new evidence becomes available.
+15. Reassess investigative dispositions when new evidence becomes available.
 
 ## 32. Demonstrated Technical Competencies
 
 The investigation demonstrated practical experience in:
 
-\- Cyber Threat Intelligence enrichment.
+- Cyber Threat Intelligence enrichment.
 
-\- External IP reputation analysis.
+- External IP reputation analysis.
 
-\- Autonomous system identification.
+- Autonomous system identification.
 
-\- Shared infrastructure risk assessment.
+- Shared infrastructure risk assessment.
 
-\- Malware relationship interpretation.
+- Malware relationship interpretation.
 
-\- Indicator of Compromise extraction.
+- Indicator of Compromise extraction.
 
-\- SHA-256 cryptographic hash comparison.
+- SHA-256 cryptographic hash comparison.
 
-\- Process-based threat hunting.
+- Process-based threat hunting.
 
-\- Filename-based IOC hunting.
+- Filename-based IOC hunting.
 
-\- PowerShell endpoint investigation.
+- PowerShell endpoint investigation.
 
-\- Executable digital signature verification.
+- Executable digital signature verification.
 
-\- Antivirus security posture assessment.
+- Antivirus security posture assessment.
 
-\- MITRE ATT&CK contextual mapping.
+- MITRE ATT&CK contextual mapping.
 
-\- Evidence-based security alert triage.
+- Evidence-based security alert triage.
 
-\- Investigation limitation documentation.
+- Investigation limitation documentation.
 
-\- Proportionate incident escalation assessment.
+- Proportionate incident escalation assessment.
 
 These competencies were demonstrated within an independent cybersecurity laboratory environment.
 
@@ -930,7 +930,7 @@ Endpoint security posture assessment: PASS.
 
 Confirmed endpoint compromise: None established within investigation scope.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

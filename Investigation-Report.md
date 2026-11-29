@@ -33,61 +33,61 @@ The alert was classified as benign laboratory activity following evidence correl
 
 ## 3. Investigation Objectives
 
-\- Establish an observable network traffic baseline.
+- Establish an observable network traffic baseline.
 
-\- Identify unusual or potentially suspicious network communications.
+- Identify unusual or potentially suspicious network communications.
 
-\- Investigate network protocols and encrypted traffic characteristics.
+- Investigate network protocols and encrypted traffic characteristics.
 
-\- Evaluate DNS tunnelling and command-and-control indicators.
+- Evaluate DNS tunnelling and command-and-control indicators.
 
-\- Investigate external IP addresses using threat intelligence.
+- Investigate external IP addresses using threat intelligence.
 
-\- Conduct targeted endpoint indicator-of-compromise investigations.
+- Conduct targeted endpoint indicator-of-compromise investigations.
 
-\- Correlate network packets with operating system security telemetry.
+- Correlate network packets with operating system security telemetry.
 
-\- Develop a configurable behavioural detection engine.
+- Develop a configurable behavioural detection engine.
 
-\- Validate detection logic using synthetic and controlled live activity.
+- Validate detection logic using synthetic and controlled live activity.
 
-\- Preserve structured investigation evidence.
+- Preserve structured investigation evidence.
 
-\- Restore temporary laboratory security configurations.
+- Restore temporary laboratory security configurations.
 
 ## 4. Investigation Scope
 
 ### In Scope
 
-\- Network traffic originating from or received by the authorised workstation.
+- Network traffic originating from or received by the authorised workstation.
 
-\- Passive packet acquisition and protocol analysis.
+- Passive packet acquisition and protocol analysis.
 
-\- External IP reputation and malware association research.
+- External IP reputation and malware association research.
 
-\- Targeted local process and file investigations.
+- Targeted local process and file investigations.
 
-\- Windows Security Event ID 5156.
+- Windows Security Event ID 5156.
 
-\- Controlled TCP loopback connections.
+- Controlled TCP loopback connections.
 
-\- PowerShell detection engineering and regression testing.
+- PowerShell detection engineering and regression testing.
 
 ### Out of Scope
 
-\- Unauthorised scanning of external systems.
+- Unauthorised scanning of external systems.
 
-\- Exploitation of third-party infrastructure.
+- Exploitation of third-party infrastructure.
 
-\- Malware execution.
+- Malware execution.
 
-\- TLS traffic decryption.
+- TLS traffic decryption.
 
-\- Full forensic disk or memory acquisition.
+- Full forensic disk or memory acquisition.
 
-\- Enterprise SIEM deployment.
+- Enterprise SIEM deployment.
 
-\- Production-scale detection performance assessment.
+- Production-scale detection performance assessment.
 
 ## 5. Technical Environment
 
@@ -106,31 +106,31 @@ The alert was classified as benign laboratory activity following evidence correl
 
 The investigation followed an evidence-driven workflow:
 
-1\. Network traffic acquisition.
+1. Network traffic acquisition.
 
-2\. Baseline establishment.
+2. Baseline establishment.
 
-3\. Protocol-level inspection.
+3. Protocol-level inspection.
 
-4\. Suspicious activity identification.
+4. Suspicious activity identification.
 
-5\. Threat intelligence enrichment.
+5. Threat intelligence enrichment.
 
-6\. Targeted endpoint investigation.
+6. Targeted endpoint investigation.
 
-7\. Security telemetry extraction.
+7. Security telemetry extraction.
 
-8\. Data normalisation and correlation.
+8. Data normalisation and correlation.
 
-9\. Behavioural detection engineering.
+9. Behavioural detection engineering.
 
-10\. Detection regression testing.
+10. Detection regression testing.
 
-11\. Controlled live validation.
+11. Controlled live validation.
 
-12\. Alert classification and reporting.
+12. Alert classification and reporting.
 
-13\. Security configuration restoration.
+13. Security configuration restoration.
 
 Investigative hypotheses were evaluated against available evidence rather than treated as confirmed security incidents.
 
@@ -168,37 +168,37 @@ The baseline represents a limited observation period and does not establish comp
 
 TCP connections were investigated through:
 
-\- SYN, SYN-ACK and ACK flag analysis.
+- SYN, SYN-ACK and ACK flag analysis.
 
-\- Connection establishment verification.
+- Connection establishment verification.
 
-\- TCP stream reconstruction.
+- TCP stream reconstruction.
 
-\- Sequence and acknowledgement number analysis.
+- Sequence and acknowledgement number analysis.
 
-\- Retransmission analysis.
+- Retransmission analysis.
 
-\- Duplicate acknowledgement investigation.
+- Duplicate acknowledgement investigation.
 
-\- Duplicate Selective Acknowledgement analysis.
+- Duplicate Selective Acknowledgement analysis.
 
-\- Payload size and timing analysis.
+- Payload size and timing analysis.
 
 TLS investigations examined:
 
-\- Client Hello and Server Hello messages.
+- Client Hello and Server Hello messages.
 
-\- Supported and negotiated TLS versions.
+- Supported and negotiated TLS versions.
 
-\- Cipher suite negotiation.
+- Cipher suite negotiation.
 
-\- Server Name Indication.
+- Server Name Indication.
 
-\- Application-Layer Protocol Negotiation.
+- Application-Layer Protocol Negotiation.
 
-\- Supported cryptographic groups.
+- Supported cryptographic groups.
 
-\- Encrypted application traffic.
+- Encrypted application traffic.
 
 TLS 1.3 negotiation was observed in a selected connection.
 
@@ -212,11 +212,11 @@ TLS client fingerprinting was performed to evaluate similarities and differences
 
 Three distinct JA3 fingerprints were identified:
 
-\- a03b4937b7cf223aed00b40c3c8b6f56
+- a03b4937b7cf223aed00b40c3c8b6f56
 
-\- 8e8981a2d96c314c95f662a32dcbd7b6
+- 8e8981a2d96c314c95f662a32dcbd7b6
 
-\- 7fa8f2a25ce8652fff53a5feecfefd81
+- 7fa8f2a25ce8652fff53a5feecfefd81
 
 The three Client Hello messages shared the following JA4 fingerprint:
 
@@ -238,19 +238,19 @@ Fingerprint-based attribution should be supported by additional process, destina
 
 DNS traffic was examined for indicators potentially associated with:
 
-\- DNS tunnelling.
+- DNS tunnelling.
 
-\- Command-and-control communications.
+- Command-and-control communications.
 
-\- Unusual query types.
+- Unusual query types.
 
-\- Excessively long domain names.
+- Excessively long domain names.
 
-\- Abnormal subdomain structures.
+- Abnormal subdomain structures.
 
-\- Failed or unanswered queries.
+- Failed or unanswered queries.
 
-\- Unusual response characteristics.
+- Unusual response characteristics.
 
 ### DNS Investigation Results
 
@@ -331,21 +331,21 @@ A targeted endpoint investigation was subsequently conducted.
 
 The endpoint investigation included:
 
-\- Process enumeration.
+- Process enumeration.
 
-\- Targeted filename searches.
+- Targeted filename searches.
 
-\- SHA-256 file hashing.
+- SHA-256 file hashing.
 
-\- Comparison against a selected malware hash.
+- Comparison against a selected malware hash.
 
-\- Executable digital signature verification.
+- Executable digital signature verification.
 
-\- Endpoint antivirus configuration assessment.
+- Endpoint antivirus configuration assessment.
 
-\- Antivirus service status verification.
+- Antivirus service status verification.
 
-\- Available quarantine and threat-detection checks.
+- Available quarantine and threat-detection checks.
 
 ### Targeted File Hash Results
 
@@ -405,25 +405,25 @@ Event ID 5156 was selected as the primary telemetry source for process-level net
 
 Relevant event attributes included:
 
-\- Event timestamp.
+- Event timestamp.
 
-\- Event record ID.
+- Event record ID.
 
-\- Process ID.
+- Process ID.
 
-\- Application path.
+- Application path.
 
-\- Connection direction.
+- Connection direction.
 
-\- Source IP address.
+- Source IP address.
 
-\- Source port.
+- Source port.
 
-\- Destination IP address.
+- Destination IP address.
 
-\- Destination port.
+- Destination port.
 
-\- Transport protocol.
+- Transport protocol.
 
 PowerShell was used to parse event XML, extract structured attributes and normalise security telemetry.
 
@@ -501,7 +501,7 @@ Five legitimate TCP client connections were generated using PowerShell.
 | Destination IP | 127.0.0.1 |
 | Application | powershell.exe |
 | Process ID | 23048 |
-| Destination ports | 18080â€“18084 |
+| Destination ports | 18080–18084 |
 | Successful connections | 5 |
 | Experiment duration | Approximately 10.1 seconds |
 
@@ -619,25 +619,25 @@ The alert was exported to CSV, reimported and successfully validated.
 
 ## 22. Recommendations
 
-1\. Establish longer-duration network baselines to improve behavioural context.
+1. Establish longer-duration network baselines to improve behavioural context.
 
-2\. Evaluate Windows Filtering Platform Event ID 5157 as an additional detection source.
+2. Evaluate Windows Filtering Platform Event ID 5157 as an additional detection source.
 
-3\. Introduce configurable exclusions for known legitimate multi-port activity.
+3. Introduce configurable exclusions for known legitimate multi-port activity.
 
-4\. Improve connection correlation using temporal and process-lifecycle attributes.
+4. Improve connection correlation using temporal and process-lifecycle attributes.
 
-5\. Develop continuous or scheduled security telemetry collection.
+5. Develop continuous or scheduled security telemetry collection.
 
-6\. Implement alert suppression and duplicate alert management.
+6. Implement alert suppression and duplicate alert management.
 
-7\. Introduce contextual severity assessment.
+7. Introduce contextual severity assessment.
 
-8\. Evaluate integration with a SIEM platform.
+8. Evaluate integration with a SIEM platform.
 
-9\. Conduct additional authorised detection validation scenarios.
+9. Conduct additional authorised detection validation scenarios.
 
-10\. Maintain privacy-aware evidence collection and publication procedures.
+10. Maintain privacy-aware evidence collection and publication procedures.
 
 These recommendations represent proposed future enhancements rather than implemented capabilities.
 
@@ -645,13 +645,13 @@ These recommendations represent proposed future enhancements rather than impleme
 
 | Evidence reference | Description |
 |---|---|
-| 06â€“08 | Protocol hierarchy, endpoint and conversation analysis |
-| 09â€“15 | External IP investigation and TCP traffic analysis |
-| 16â€“19 | ARP investigation and address mapping verification |
-| 20â€“33 | Unclassified traffic, threat intelligence and endpoint investigation |
-| 39â€“41 | WFP telemetry extraction, normalisation and correlation |
-| 42â€“47 | Detection logic and regression testing |
-| 48â€“54 | Audit restoration, script validation and synthetic alert reporting |
+| 06–08 | Protocol hierarchy, endpoint and conversation analysis |
+| 09–15 | External IP investigation and TCP traffic analysis |
+| 16–19 | ARP investigation and address mapping verification |
+| 20–33 | Unclassified traffic, threat intelligence and endpoint investigation |
+| 39–41 | WFP telemetry extraction, normalisation and correlation |
+| 42–47 | Detection logic and regression testing |
+| 48–54 | Audit restoration, script validation and synthetic alert reporting |
 | 55 | Controlled live TCP connection generation |
 | 56 | Live TCP SYN validation |
 | 57 | Live TCP SYN-ACK validation |
@@ -664,15 +664,15 @@ These recommendations represent proposed future enhancements rather than impleme
 
 ### Structured Evidence Files
 
-\- scripts/SOC-PortScan-Detector.ps1
+- scripts/SOC-PortScan-Detector.ps1
 
-\- tests/Test-PortScan-Detector.ps1
+- tests/Test-PortScan-Detector.ps1
 
-\- reports/PortScan-Regression-Results.csv
+- reports/PortScan-Regression-Results.csv
 
-\- reports/PortScan-Synthetic-Alert.csv
+- reports/PortScan-Synthetic-Alert.csv
 
-\- reports/PortScan-Live-Alert.csv
+- reports/PortScan-Live-Alert.csv
 
 Evidence references identify laboratory artefacts. Public availability is subject to sanitisation and privacy review.
 
@@ -713,7 +713,7 @@ The project demonstrates practical competencies relevant to SOC analysis, networ
 
 **Security configuration restoration:** PASS.
 
-\---
+---
 
-*Independent Cybersecurity Portfolio Project â€” November 2026*
+*Independent Cybersecurity Portfolio Project — November 2026*
 

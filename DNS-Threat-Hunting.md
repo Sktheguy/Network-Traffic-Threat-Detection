@@ -14,27 +14,27 @@ No confirmed DNS tunnelling, DNS-based command-and-control communication or mali
 
 ## 2. Investigation Objectives
 
-\- Establish observable DNS communication patterns.
+- Establish observable DNS communication patterns.
 
-\- Differentiate conventional DNS from multicast DNS.
+- Differentiate conventional DNS from multicast DNS.
 
-\- Correlate DNS queries with corresponding responses.
+- Correlate DNS queries with corresponding responses.
 
-\- Analyse DNS record types and response codes.
+- Analyse DNS record types and response codes.
 
-\- Evaluate DNS resolution latency.
+- Evaluate DNS resolution latency.
 
-\- Investigate unusual domain name structures.
+- Investigate unusual domain name structures.
 
-\- Identify potential DNS tunnelling indicators.
+- Identify potential DNS tunnelling indicators.
 
-\- Investigate potential command-and-control communication.
+- Investigate potential command-and-control communication.
 
-\- Evaluate DNS answer records and Time to Live values.
+- Evaluate DNS answer records and Time to Live values.
 
-\- Correlate DNS resolution with subsequent network connections.
+- Correlate DNS resolution with subsequent network connections.
 
-\- Establish reproducible Wireshark threat hunting filters.
+- Establish reproducible Wireshark threat hunting filters.
 
 ## 3. Technical Environment
 
@@ -60,17 +60,17 @@ DNS provides a mechanism for resolving domain names and retrieving associated re
 
 Although DNS is essential to legitimate network operations, adversaries may abuse DNS infrastructure for activities including:
 
-\- Command-and-control communication.
+- Command-and-control communication.
 
-\- Data exfiltration through DNS tunnelling.
+- Data exfiltration through DNS tunnelling.
 
-\- Domain generation algorithm activity.
+- Domain generation algorithm activity.
 
-\- Malicious infrastructure discovery.
+- Malicious infrastructure discovery.
 
-\- Fast-flux infrastructure.
+- Fast-flux infrastructure.
 
-\- Covert communication channels.
+- Covert communication channels.
 
 DNS threat hunting requires contextual evaluation of multiple indicators rather than reliance on individual query characteristics.
 
@@ -317,19 +317,19 @@ DNS tunnelling involves the use of DNS communications to transport information b
 
 Potential investigative indicators include:
 
-\- Excessively long query names.
+- Excessively long query names.
 
-\- High-entropy subdomain labels.
+- High-entropy subdomain labels.
 
-\- Unusual query types.
+- Unusual query types.
 
-\- Repeated queries to uncommon domains.
+- Repeated queries to uncommon domains.
 
-\- Abnormal query frequency.
+- Abnormal query frequency.
 
-\- Unusual query or response sizes.
+- Unusual query or response sizes.
 
-\- Encoded information within domain labels.
+- Encoded information within domain labels.
 
 ### 13.1 Long Domain Name Investigation
 
@@ -457,21 +457,21 @@ The A record response associated with extension.femetrics.grammarly.io returned 
 
 ### 16.1 Returned IPv4 Addresses
 
-\- 52.200.120.96
+- 52.200.120.96
 
-\- 54.234.224.27
+- 54.234.224.27
 
-\- 54.163.110.32
+- 54.163.110.32
 
-\- 98.90.183.73
+- 98.90.183.73
 
-\- 32.194.79.248
+- 32.194.79.248
 
-\- 54.157.102.211
+- 54.157.102.211
 
-\- 3.213.10.201
+- 3.213.10.201
 
-\- 54.175.47.2
+- 54.175.47.2
 
 Multiple address records may support load balancing, availability and distributed application infrastructure.
 
@@ -517,17 +517,17 @@ The corresponding TLS Client Hello contained the same domain name in its SNI fie
 
 The packet sequence established a consistent observable relationship between:
 
-1\. Domain resolution.
+1. Domain resolution.
 
-2\. Returned IPv4 address.
+2. Returned IPv4 address.
 
-3\. TCP connection initiation.
+3. TCP connection initiation.
 
-4\. TCP connection establishment.
+4. TCP connection establishment.
 
-5\. TLS Client Hello metadata.
+5. TLS Client Hello metadata.
 
-6\. TLS Server Hello negotiation.
+6. TLS Server Hello negotiation.
 
 This correlation demonstrates the value of combining evidence across multiple protocol layers.
 
@@ -601,27 +601,27 @@ These filters are intended to support manual investigation rather than independe
 
 Future DNS detection capabilities could evaluate:
 
-\- Query frequency per endpoint.
+- Query frequency per endpoint.
 
-\- Unique subdomain counts.
+- Unique subdomain counts.
 
-\- Domain name length distributions.
+- Domain name length distributions.
 
-\- Shannon entropy of individual domain labels.
+- Shannon entropy of individual domain labels.
 
-\- NXDOMAIN response ratios.
+- NXDOMAIN response ratios.
 
-\- Unusual record type frequency.
+- Unusual record type frequency.
 
-\- DNS query and response size distributions.
+- DNS query and response size distributions.
 
-\- Repeated communication intervals.
+- Repeated communication intervals.
 
-\- Destination domain reputation.
+- Destination domain reputation.
 
-\- Historical domain-to-IP address changes.
+- Historical domain-to-IP address changes.
 
-\- Process-level DNS attribution.
+- Process-level DNS attribution.
 
 Detection thresholds should be established using representative network baselines.
 
@@ -672,57 +672,57 @@ Original packet captures and unsanitised screenshots are excluded from public di
 
 ## 24. Investigation Limitations
 
-\- The original capture covered approximately 42 seconds.
+- The original capture covered approximately 42 seconds.
 
-\- Only seven conventional DNS transactions were observed.
+- Only seven conventional DNS transactions were observed.
 
-\- The sample was insufficient for reliable long-term behavioural modelling.
+- The sample was insufficient for reliable long-term behavioural modelling.
 
-\- Formal domain entropy analysis was not performed.
+- Formal domain entropy analysis was not performed.
 
-\- Domain generation algorithm detection was not automated.
+- Domain generation algorithm detection was not automated.
 
-\- DNS tunnelling detection was not validated against malicious samples.
+- DNS tunnelling detection was not validated against malicious samples.
 
-\- Historical process-level DNS attribution was incomplete.
+- Historical process-level DNS attribution was incomplete.
 
-\- Encrypted DNS communications may not have been visible as conventional DNS.
+- Encrypted DNS communications may not have been visible as conventional DNS.
 
-\- DNS over HTTPS and DNS over TLS were not decrypted.
+- DNS over HTTPS and DNS over TLS were not decrypted.
 
-\- Fast-flux investigation lacked longitudinal DNS observations.
+- Fast-flux investigation lacked longitudinal DNS observations.
 
-\- No automated DNS detection engine was implemented.
+- No automated DNS detection engine was implemented.
 
-\- Production detection accuracy was not evaluated.
+- Production detection accuracy was not evaluated.
 
 The absence of observed DNS threat indicators does not establish the absence of malicious activity outside the investigation scope.
 
 ## 25. Recommendations
 
-1\. Extend DNS monitoring across multiple observation periods.
+1. Extend DNS monitoring across multiple observation periods.
 
-2\. Establish application-specific DNS communication baselines.
+2. Establish application-specific DNS communication baselines.
 
-3\. Introduce domain entropy analysis for suspicious query investigation.
+3. Introduce domain entropy analysis for suspicious query investigation.
 
-4\. Monitor abnormal NXDOMAIN response ratios.
+4. Monitor abnormal NXDOMAIN response ratios.
 
-5\. Correlate DNS activity with process-level endpoint telemetry.
+5. Correlate DNS activity with process-level endpoint telemetry.
 
-6\. Evaluate repeated subdomain queries and communication frequency.
+6. Evaluate repeated subdomain queries and communication frequency.
 
-7\. Combine domain reputation with independent behavioural indicators.
+7. Combine domain reputation with independent behavioural indicators.
 
-8\. Monitor historical domain-to-IP address changes.
+8. Monitor historical domain-to-IP address changes.
 
-9\. Develop and validate contextual DNS detection rules.
+9. Develop and validate contextual DNS detection rules.
 
-10\. Evaluate appropriate visibility into encrypted DNS communications.
+10. Evaluate appropriate visibility into encrypted DNS communications.
 
-11\. Integrate DNS telemetry into future SIEM investigations.
+11. Integrate DNS telemetry into future SIEM investigations.
 
-12\. Maintain privacy-aware DNS evidence retention procedures.
+12. Maintain privacy-aware DNS evidence retention procedures.
 
 ## 26. Conclusion
 
@@ -748,7 +748,7 @@ DNS-to-TCP-to-TLS correlation: PASS.
 
 Confirmed malicious DNS activity: None established within investigation scope.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

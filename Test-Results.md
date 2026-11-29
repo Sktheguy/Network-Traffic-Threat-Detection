@@ -20,39 +20,39 @@ The results demonstrate successful laboratory validation rather than established
 
 ## 2. Test Objectives
 
-\- Validate the implemented detection algorithm.
+- Validate the implemented detection algorithm.
 
-\- Verify configurable detection thresholds.
+- Verify configurable detection thresholds.
 
-\- Verify sliding time window behaviour.
+- Verify sliding time window behaviour.
 
-\- Confirm distinct destination port counting.
+- Confirm distinct destination port counting.
 
-\- Evaluate positive and negative detection scenarios.
+- Evaluate positive and negative detection scenarios.
 
-\- Verify process-level grouping.
+- Verify process-level grouping.
 
-\- Verify TCP protocol filtering.
+- Verify TCP protocol filtering.
 
-\- Validate security telemetry extraction.
+- Validate security telemetry extraction.
 
-\- Validate event normalisation.
+- Validate event normalisation.
 
-\- Validate event correlation and deduplication.
+- Validate event correlation and deduplication.
 
-\- Confirm PowerShell script syntax integrity.
+- Confirm PowerShell script syntax integrity.
 
-\- Validate independent script execution.
+- Validate independent script execution.
 
-\- Verify controlled live network connections.
+- Verify controlled live network connections.
 
-\- Validate structured security alert generation.
+- Validate structured security alert generation.
 
-\- Confirm CSV export and reimport integrity.
+- Confirm CSV export and reimport integrity.
 
-\- Verify laboratory security configuration restoration.
+- Verify laboratory security configuration restoration.
 
-\- Identify detection limitations and future testing requirements.
+- Identify detection limitations and future testing requirements.
 
 ## 3. Test Environment
 
@@ -78,49 +78,49 @@ The results demonstrate successful laboratory validation rather than established
 
 The testing programme covered the following components:
 
-\- Detection function behaviour.
+- Detection function behaviour.
 
-\- Positive and negative detection scenarios.
+- Positive and negative detection scenarios.
 
-\- Temporal detection logic.
+- Temporal detection logic.
 
-\- Process isolation.
+- Process isolation.
 
-\- Protocol exclusion.
+- Protocol exclusion.
 
-\- Static script syntax validation.
+- Static script syntax validation.
 
-\- Saved implementation validation.
+- Saved implementation validation.
 
-\- Independent regression execution.
+- Independent regression execution.
 
-\- Windows Security event extraction.
+- Windows Security event extraction.
 
-\- Structured event normalisation.
+- Structured event normalisation.
 
-\- Logical connection correlation.
+- Logical connection correlation.
 
-\- Live packet-level verification.
+- Live packet-level verification.
 
-\- Live security alert generation.
+- Live security alert generation.
 
-\- CSV reporting.
+- CSV reporting.
 
-\- Laboratory cleanup.
+- Laboratory cleanup.
 
 The testing programme did not establish:
 
-\- Production-scale detection performance.
+- Production-scale detection performance.
 
-\- Real-world malicious activity classification accuracy.
+- Real-world malicious activity classification accuracy.
 
-\- Comprehensive adversary technique coverage.
+- Comprehensive adversary technique coverage.
 
-\- Continuous security monitoring reliability.
+- Continuous security monitoring reliability.
 
-\- Production SIEM integration.
+- Production SIEM integration.
 
-\- Detection coverage for every blocked or unsuccessful connection attempt.
+- Detection coverage for every blocked or unsuccessful connection attempt.
 
 ## 5. Test Artefacts
 
@@ -236,9 +236,9 @@ The packet capture demonstrated successful TCP connection establishment and grac
 
 The two matching Windows Security event record identifiers were:
 
-\- 173373.
+- 173373.
 
-\- 173374.
+- 173374.
 
 Both records corresponded to the same controlled logical TCP connection.
 
@@ -258,27 +258,27 @@ Raw Windows Security event fields were transformed into consistent structured co
 
 The normalisation process extracted and represented:
 
-\- Event timestamp.
+- Event timestamp.
 
-\- Process identifier.
+- Process identifier.
 
-\- Executable name.
+- Executable name.
 
-\- Source IP address.
+- Source IP address.
 
-\- Source port.
+- Source port.
 
-\- Destination IP address.
+- Destination IP address.
 
-\- Destination port.
+- Destination port.
 
-\- Transport protocol.
+- Transport protocol.
 
-\- Connection direction.
+- Connection direction.
 
-\- Connection disposition.
+- Connection disposition.
 
-\- Original event record identifier.
+- Original event record identifier.
 
 ### 10.1 Protocol Mapping
 
@@ -711,21 +711,21 @@ tests/Test-PortScan-Detector.ps1
 
 The test script was designed to:
 
-\- Load the detection function using a relative repository path.
+- Load the detection function using a relative repository path.
 
-\- Construct reproducible synthetic connection fixtures.
+- Construct reproducible synthetic connection fixtures.
 
-\- Use a fixed reference timestamp.
+- Use a fixed reference timestamp.
 
-\- Execute eight predefined scenarios.
+- Execute eight predefined scenarios.
 
-\- Compare actual alert counts against expected alert counts.
+- Compare actual alert counts against expected alert counts.
 
-\- Report individual scenario outcomes.
+- Report individual scenario outcomes.
 
-\- Report the overall test result.
+- Report the overall test result.
 
-\- Return a failure condition when test expectations are not satisfied.
+- Return a failure condition when test expectations are not satisfied.
 
 The standalone test suite does not require access to live Windows Security event records.
 
@@ -1014,17 +1014,17 @@ The retrieved security events were matched against known laboratory connection a
 
 Matching criteria included:
 
-\- Process identifier.
+- Process identifier.
 
-\- Source IP address.
+- Source IP address.
 
-\- Source port.
+- Source port.
 
-\- Destination IP address.
+- Destination IP address.
 
-\- Destination port.
+- Destination port.
 
-\- TCP protocol identifier.
+- TCP protocol identifier.
 
 ### 39.1 Filtering Performance
 
@@ -1394,45 +1394,45 @@ Actual screenshot availability, content integrity and privacy sanitisation must 
 
 The testing programme demonstrated practical experience in:
 
-\- Security detection validation.
+- Security detection validation.
 
-\- Functional testing.
+- Functional testing.
 
-\- Regression testing.
+- Regression testing.
 
-\- Positive and negative test design.
+- Positive and negative test design.
 
-\- Boundary-oriented test design.
+- Boundary-oriented test design.
 
-\- Expected and actual result comparison.
+- Expected and actual result comparison.
 
-\- PowerShell script testing.
+- PowerShell script testing.
 
-\- Static syntax analysis.
+- Static syntax analysis.
 
-\- Independent execution validation.
+- Independent execution validation.
 
-\- Windows Security event investigation.
+- Windows Security event investigation.
 
-\- Security telemetry normalisation.
+- Security telemetry normalisation.
 
-\- Event correlation and deduplication.
+- Event correlation and deduplication.
 
-\- Network packet analysis.
+- Network packet analysis.
 
-\- TCP handshake validation.
+- TCP handshake validation.
 
-\- Temporal behavioural analysis.
+- Temporal behavioural analysis.
 
-\- Structured security alert reporting.
+- Structured security alert reporting.
 
-\- CSV data integrity validation.
+- CSV data integrity validation.
 
-\- Test defect documentation.
+- Test defect documentation.
 
-\- Evidence-based alert disposition.
+- Evidence-based alert disposition.
 
-\- Laboratory security configuration restoration.
+- Laboratory security configuration restoration.
 
 These competencies were demonstrated within an independent cybersecurity laboratory.
 
@@ -1495,7 +1495,7 @@ Laboratory security configuration restoration: PASS.
 
 Overall status: Successfully implemented and laboratory validated.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

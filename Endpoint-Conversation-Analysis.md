@@ -16,29 +16,29 @@ No confirmed data exfiltration, ARP poisoning, malicious command-and-control com
 
 ## 2. Investigation Objectives
 
-\- Identify active network endpoints.
+- Identify active network endpoints.
 
-\- Establish network conversation distributions.
+- Establish network conversation distributions.
 
-\- Analyse communication volumes and directionality.
+- Analyse communication volumes and directionality.
 
-\- Identify high-volume external destinations.
+- Identify high-volume external destinations.
 
-\- Investigate asymmetric network communications.
+- Investigate asymmetric network communications.
 
-\- Evaluate potential data exfiltration indicators.
+- Evaluate potential data exfiltration indicators.
 
-\- Investigate possible command-and-control communication.
+- Investigate possible command-and-control communication.
 
-\- Correlate network observations with endpoint processes.
+- Correlate network observations with endpoint processes.
 
-\- Verify executable digital signatures.
+- Verify executable digital signatures.
 
-\- Investigate ARP mapping consistency.
+- Investigate ARP mapping consistency.
 
-\- Examine unclassified TCP and UDP traffic.
+- Examine unclassified TCP and UDP traffic.
 
-\- Establish evidence-based security dispositions.
+- Establish evidence-based security dispositions.
 
 ## 3. Technical Environment
 
@@ -347,17 +347,17 @@ They do not represent decrypted application content or independently verified un
 
 Outbound traffic asymmetry may warrant investigation for:
 
-\- Data exfiltration.
+- Data exfiltration.
 
-\- Unauthorised file transfers.
+- Unauthorised file transfers.
 
-\- Automated application uploads.
+- Automated application uploads.
 
-\- Telemetry transmission.
+- Telemetry transmission.
 
-\- Cloud synchronisation.
+- Cloud synchronisation.
 
-\- Legitimate application requests.
+- Legitimate application requests.
 
 Traffic asymmetry alone is insufficient to distinguish between these possibilities.
 
@@ -550,13 +550,13 @@ The current IPv4 neighbour cache was examined using Windows PowerShell.
 
 The observed cache included:
 
-\- A reachable gateway entry.
+- A reachable gateway entry.
 
-\- Broadcast address mappings.
+- Broadcast address mappings.
 
-\- Multicast address mappings.
+- Multicast address mappings.
 
-\- An unreachable link-local address entry.
+- An unreachable link-local address entry.
 
 The current gateway hardware address was consistent with the requester hardware address observed in the historical ARP investigation.
 
@@ -570,11 +570,11 @@ The entry was associated with an all-zero hardware address and an Unreachable st
 
 Additional investigation identified:
 
-\- No current matching TCP connections.
+- No current matching TCP connections.
 
-\- No matching historical IPv4 packets.
+- No matching historical IPv4 packets.
 
-\- No matching historical ARP packets.
+- No matching historical ARP packets.
 
 The origin of the neighbour cache entry was not established.
 
@@ -681,15 +681,15 @@ The original sequence has been excluded from this public report.
 
 Supporting observations included:
 
-\- Communication over UDP port 443.
+- Communication over UDP port 443.
 
-\- Destination infrastructure associated with Google.
+- Destination infrastructure associated with Google.
 
-\- Possible QUIC short-header characteristics.
+- Possible QUIC short-header characteristics.
 
-\- A repeated candidate connection identifier sequence.
+- A repeated candidate connection identifier sequence.
 
-\- Bidirectional communication exchanges.
+- Bidirectional communication exchanges.
 
 However, the original QUIC handshake was unavailable.
 
@@ -770,31 +770,31 @@ No confirmed malicious TCP activity was established.
 
 The investigation followed a structured analytical workflow.
 
-1\. Establish the network traffic baseline.
+1. Establish the network traffic baseline.
 
-2\. Identify active endpoints and conversations.
+2. Identify active endpoints and conversations.
 
-3\. Prioritise unusual or high-volume communication.
+3. Prioritise unusual or high-volume communication.
 
-4\. Isolate relevant packets using display filters.
+4. Isolate relevant packets using display filters.
 
-5\. Examine protocol and transport-layer characteristics.
+5. Examine protocol and transport-layer characteristics.
 
-6\. Measure payload volumes and communication timing.
+6. Measure payload volumes and communication timing.
 
-7\. Investigate external infrastructure reputation.
+7. Investigate external infrastructure reputation.
 
-8\. Inspect current endpoint processes.
+8. Inspect current endpoint processes.
 
-9\. Verify executable digital signatures.
+9. Verify executable digital signatures.
 
-10\. Correlate independent evidence sources.
+10. Correlate independent evidence sources.
 
-11\. Identify evidence gaps and alternative explanations.
+11. Identify evidence gaps and alternative explanations.
 
-12\. Assign a proportionate security disposition.
+12. Assign a proportionate security disposition.
 
-13\. Document findings and investigation limitations.
+13. Document findings and investigation limitations.
 
 This workflow supports evidence-based SOC alert triage and network threat hunting.
 
@@ -850,65 +850,65 @@ Original packet captures and unsanitised screenshots are excluded from public di
 
 ## 29. Investigation Limitations
 
-\- The original baseline capture covered approximately 42 seconds.
+- The original baseline capture covered approximately 42 seconds.
 
-\- Historical connection establishment was unavailable for selected streams.
+- Historical connection establishment was unavailable for selected streams.
 
-\- Historical process attribution was incomplete.
+- Historical process attribution was incomplete.
 
-\- Current endpoint telemetry could not establish historical process identity.
+- Current endpoint telemetry could not establish historical process identity.
 
-\- Application payloads were not decrypted.
+- Application payloads were not decrypted.
 
-\- Observed TCP payload lengths may differ from unique application data volumes.
+- Observed TCP payload lengths may differ from unique application data volumes.
 
-\- Rounded conversation statistics limit numerical precision.
+- Rounded conversation statistics limit numerical precision.
 
-\- Shared infrastructure reputation does not establish communication legitimacy.
+- Shared infrastructure reputation does not establish communication legitimacy.
 
-\- Related malware files were not linked to the captured communications.
+- Related malware files were not linked to the captured communications.
 
-\- Long-term communication periodicity was not established.
+- Long-term communication periodicity was not established.
 
-\- Probable QUIC traffic was not conclusively decoded.
+- Probable QUIC traffic was not conclusively decoded.
 
-\- ARP observations were limited to the selected capture period.
+- ARP observations were limited to the selected capture period.
 
-\- No confirmed malicious network sample was used.
+- No confirmed malicious network sample was used.
 
-\- No automated exfiltration or beaconing detector was implemented.
+- No automated exfiltration or beaconing detector was implemented.
 
-\- Production detection accuracy was not evaluated.
+- Production detection accuracy was not evaluated.
 
 ## 30. Recommendations
 
-1\. Extend network monitoring across representative observation periods.
+1. Extend network monitoring across representative observation periods.
 
-2\. Establish application-specific communication baselines.
+2. Establish application-specific communication baselines.
 
-3\. Correlate packet captures with timestamped endpoint process telemetry.
+3. Correlate packet captures with timestamped endpoint process telemetry.
 
-4\. Monitor significant changes in outbound communication volumes.
+4. Monitor significant changes in outbound communication volumes.
 
-5\. Investigate repeated traffic bursts using longer timing histories.
+5. Investigate repeated traffic bursts using longer timing histories.
 
-6\. Combine infrastructure reputation with independent behavioural evidence.
+6. Combine infrastructure reputation with independent behavioural evidence.
 
-7\. Establish historical DNS-to-process-to-connection correlation.
+7. Establish historical DNS-to-process-to-connection correlation.
 
-8\. Monitor unexpected ARP mapping changes.
+8. Monitor unexpected ARP mapping changes.
 
-9\. Improve protocol visibility for encrypted UDP communications.
+9. Improve protocol visibility for encrypted UDP communications.
 
-10\. Develop contextual detection logic for potential data exfiltration.
+10. Develop contextual detection logic for potential data exfiltration.
 
-11\. Evaluate periodic communication detection against controlled datasets.
+11. Evaluate periodic communication detection against controlled datasets.
 
-12\. Maintain privacy-aware evidence collection and retention procedures.
+12. Maintain privacy-aware evidence collection and retention procedures.
 
-13\. Avoid unnecessary blocking of shared service infrastructure.
+13. Avoid unnecessary blocking of shared service infrastructure.
 
-14\. Apply proportionate incident escalation based on corroborated evidence.
+14. Apply proportionate incident escalation based on corroborated evidence.
 
 ## 31. Conclusion
 
@@ -936,7 +936,7 @@ Unclassified transport-layer investigation: Completed with stated limitations.
 
 Confirmed malicious activity: None established within investigation scope.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

@@ -14,25 +14,25 @@ The project reinforced the importance of evidence-based investigation, contextua
 
 The primary learning objectives were:
 
-\- Develop practical network security analysis capabilities.
+- Develop practical network security analysis capabilities.
 
-\- Understand network protocol behaviour.
+- Understand network protocol behaviour.
 
-\- Investigate potentially suspicious communications.
+- Investigate potentially suspicious communications.
 
-\- Apply structured cyber threat hunting methodologies.
+- Apply structured cyber threat hunting methodologies.
 
-\- Correlate network and endpoint security telemetry.
+- Correlate network and endpoint security telemetry.
 
-\- Develop reusable security detection logic.
+- Develop reusable security detection logic.
 
-\- Validate detection behaviour through systematic testing.
+- Validate detection behaviour through systematic testing.
 
-\- Produce professional security investigation documentation.
+- Produce professional security investigation documentation.
 
-\- Understand the limitations of laboratory detection systems.
+- Understand the limitations of laboratory detection systems.
 
-\- Develop competencies relevant to Security Operations Centre environments.
+- Develop competencies relevant to Security Operations Centre environments.
 
 ## 3. Network Visibility and Baselining
 
@@ -52,19 +52,19 @@ A SOC analyst should establish an appropriate behavioural baseline before classi
 
 Baselines should account for:
 
-\- Expected application behaviour.
+- Expected application behaviour.
 
-\- Network architecture.
+- Network architecture.
 
-\- Endpoint roles.
+- Endpoint roles.
 
-\- Communication frequency.
+- Communication frequency.
 
-\- Protocol distribution.
+- Protocol distribution.
 
-\- Traffic volume.
+- Traffic volume.
 
-\- Time-dependent activity.
+- Time-dependent activity.
 
 ### Limitation
 
@@ -88,19 +88,19 @@ This activity did not establish a multi-port scanning pattern.
 
 Reconnaissance investigations should consider:
 
-\- Distinct destination ports.
+- Distinct destination ports.
 
-\- Distinct destination hosts.
+- Distinct destination hosts.
 
-\- Connection frequency.
+- Connection frequency.
 
-\- Observation windows.
+- Observation windows.
 
-\- Connection outcomes.
+- Connection outcomes.
 
-\- Source process identity.
+- Source process identity.
 
-\- Authorised vulnerability scanning activity.
+- Authorised vulnerability scanning activity.
 
 The investigation reinforced the importance of distinguishing vertical port scanning, horizontal service discovery and ordinary application communication.
 
@@ -112,23 +112,23 @@ Understanding TCP connection lifecycles improves the interpretation of network s
 
 The project examined:
 
-\- Initial SYN packets.
+- Initial SYN packets.
 
-\- SYN-ACK responses.
+- SYN-ACK responses.
 
-\- Final handshake acknowledgements.
+- Final handshake acknowledgements.
 
-\- Sequence numbers.
+- Sequence numbers.
 
-\- Acknowledgement numbers.
+- Acknowledgement numbers.
 
-\- Payload lengths.
+- Payload lengths.
 
-\- Connection termination.
+- Connection termination.
 
-\- Retransmissions.
+- Retransmissions.
 
-\- Selective acknowledgements.
+- Selective acknowledgements.
 
 The controlled loopback experiments demonstrated successful TCP connection establishment through independently observable packet sequences.
 
@@ -164,19 +164,19 @@ Encryption reduces payload visibility but does not eliminate investigative oppor
 
 The project examined TLS handshake metadata, including:
 
-\- Offered protocol versions.
+- Offered protocol versions.
 
-\- Negotiated protocol versions.
+- Negotiated protocol versions.
 
-\- Cipher suites.
+- Cipher suites.
 
-\- Server Name Indication.
+- Server Name Indication.
 
-\- Supported groups.
+- Supported groups.
 
-\- Application-Layer Protocol Negotiation.
+- Application-Layer Protocol Negotiation.
 
-\- TLS fingerprint information.
+- TLS fingerprint information.
 
 The selected TLS handshake negotiated TLS 1.3.
 
@@ -204,15 +204,15 @@ The observed differences were consistent with extension ordering variation.
 
 TLS fingerprints can support:
 
-\- Encrypted traffic clustering.
+- Encrypted traffic clustering.
 
-\- Threat intelligence enrichment.
+- Threat intelligence enrichment.
 
-\- Behavioural investigation.
+- Behavioural investigation.
 
-\- Identification of potentially unusual TLS clients.
+- Identification of potentially unusual TLS clients.
 
-\- Correlation across network observations.
+- Correlation across network observations.
 
 Fingerprint matches should be evaluated alongside destination information, endpoint telemetry and application context.
 
@@ -228,21 +228,21 @@ The baseline investigation identified seven conventional DNS queries and seven c
 
 The investigation examined:
 
-\- Query types.
+- Query types.
 
-\- Domain name structures.
+- Domain name structures.
 
-\- DNS response codes.
+- DNS response codes.
 
-\- Query and response correlation.
+- Query and response correlation.
 
-\- Response timing.
+- Response timing.
 
-\- Answer records.
+- Answer records.
 
-\- Domain label counts.
+- Domain label counts.
 
-\- Potential tunnelling indicators.
+- Potential tunnelling indicators.
 
 No confirmed DNS tunnelling or malicious DNS communication was established.
 
@@ -270,17 +270,17 @@ The corresponding parallel address query returned IPv4 address records.
 
 Accurate DNS investigation requires distinguishing between:
 
-\- Successful resolution.
+- Successful resolution.
 
-\- Successful responses without requested records.
+- Successful responses without requested records.
 
-\- Nonexistent domain responses.
+- Nonexistent domain responses.
 
-\- Server failures.
+- Server failures.
 
-\- Refused requests.
+- Refused requests.
 
-\- Unanswered transactions.
+- Unanswered transactions.
 
 Incorrect interpretation of DNS response codes can produce misleading security conclusions.
 
@@ -298,15 +298,15 @@ This established a meaningful relationship between domain resolution and observe
 
 Cross-protocol correlation can support:
 
-\- Destination identification.
+- Destination identification.
 
-\- Communication sequence reconstruction.
+- Communication sequence reconstruction.
 
-\- Investigation timeline development.
+- Investigation timeline development.
 
-\- Encrypted traffic analysis.
+- Encrypted traffic analysis.
 
-\- Threat intelligence enrichment.
+- Threat intelligence enrichment.
 
 However, temporal and protocol correlation does not automatically establish the originating endpoint process.
 
@@ -324,15 +324,15 @@ The investigation prioritised selected external communications using endpoint an
 
 These statistics provided visibility into:
 
-\- Communication relationships.
+- Communication relationships.
 
-\- Packet counts.
+- Packet counts.
 
-\- Traffic volumes.
+- Traffic volumes.
 
-\- Communication duration.
+- Communication duration.
 
-\- Traffic directionality.
+- Traffic directionality.
 
 ### Professional Application
 
@@ -348,11 +348,11 @@ A substantial outbound-to-inbound traffic imbalance is an investigative indicato
 
 The selected TCP stream contained:
 
-\- 17,947 bytes of observed outbound TCP payload.
+- 17,947 bytes of observed outbound TCP payload.
 
-\- 1,373 bytes of observed inbound TCP payload.
+- 1,373 bytes of observed inbound TCP payload.
 
-\- An outbound-to-inbound payload ratio of approximately 13.07 to 1.
+- An outbound-to-inbound payload ratio of approximately 13.07 to 1.
 
 The investigation also identified two similar outbound payload bursts.
 
@@ -362,21 +362,21 @@ No confirmed unauthorised data transfer was established.
 
 Potential exfiltration investigations should consider:
 
-\- Destination reputation.
+- Destination reputation.
 
-\- Endpoint process identity.
+- Endpoint process identity.
 
-\- Application functionality.
+- Application functionality.
 
-\- Data sensitivity.
+- Data sensitivity.
 
-\- Historical communication patterns.
+- Historical communication patterns.
 
-\- Transfer frequency.
+- Transfer frequency.
 
-\- User activity.
+- User activity.
 
-\- Authorised cloud services.
+- Authorised cloud services.
 
 Encrypted transport payload measurements must not be represented as verified plaintext data volumes.
 
@@ -398,17 +398,17 @@ Consequently, historical process attribution remained unresolved.
 
 Reliable historical attribution requires appropriately retained telemetry, including:
 
-\- Connection timestamps.
+- Connection timestamps.
 
-\- Source and destination addresses.
+- Source and destination addresses.
 
-\- Source and destination ports.
+- Source and destination ports.
 
-\- Process identifiers.
+- Process identifiers.
 
-\- Executable information.
+- Executable information.
 
-\- Relevant process creation records.
+- Relevant process creation records.
 
 Analysts should explicitly document attribution gaps rather than infer certainty from incomplete evidence.
 
@@ -452,23 +452,23 @@ The investigation did not establish local infection.
 
 IOC investigations should document:
 
-\- Indicator source.
+- Indicator source.
 
-\- Indicator type.
+- Indicator type.
 
-\- Intelligence confidence.
+- Intelligence confidence.
 
-\- Search scope.
+- Search scope.
 
-\- Search methodology.
+- Search methodology.
 
-\- Matching results.
+- Matching results.
 
-\- Unexamined locations.
+- Unexamined locations.
 
-\- Access restrictions.
+- Access restrictions.
 
-\- Relevant investigation limitations.
+- Relevant investigation limitations.
 
 A negative IOC search does not prove that an endpoint is free from compromise.
 
@@ -490,19 +490,19 @@ Endpoint security posture investigations should verify the actual operational st
 
 Relevant considerations include:
 
-\- Active security provider.
+- Active security provider.
 
-\- Real-time protection status.
+- Real-time protection status.
 
-\- Security service availability.
+- Security service availability.
 
-\- Signature currency.
+- Signature currency.
 
-\- Tamper protection.
+- Tamper protection.
 
-\- Available detection history.
+- Available detection history.
 
-\- Endpoint telemetry visibility.
+- Endpoint telemetry visibility.
 
 An empty quarantine interface does not establish the absence of historical security incidents.
 
@@ -520,19 +520,19 @@ Valid signatures supported the assessment of executable provenance.
 
 Executable investigations should combine:
 
-\- Digital signature status.
+- Digital signature status.
 
-\- Publisher information.
+- Publisher information.
 
-\- File location.
+- File location.
 
-\- File hash.
+- File hash.
 
-\- Process behaviour.
+- Process behaviour.
 
-\- Network communication.
+- Network communication.
 
-\- Threat intelligence.
+- Threat intelligence.
 
 A valid digital signature does not guarantee that an executable is harmless or that its current behaviour is authorised.
 
@@ -554,17 +554,17 @@ No confirmed ARP poisoning was established.
 
 ARP investigations should consider:
 
-\- Hardware address consistency.
+- Hardware address consistency.
 
-\- IP-to-MAC mapping changes.
+- IP-to-MAC mapping changes.
 
-\- Gateway identity.
+- Gateway identity.
 
-\- Duplicate-address indicators.
+- Duplicate-address indicators.
 
-\- Gratuitous ARP activity.
+- Gratuitous ARP activity.
 
-\- Network configuration changes.
+- Network configuration changes.
 
 The absence of suspicious ARP observations within a short capture does not establish comprehensive protection against local network attacks.
 
@@ -586,21 +586,21 @@ The final assessment remained probable QUIC with moderate confidence.
 
 Unclassified traffic investigations should examine:
 
-\- Transport protocol.
+- Transport protocol.
 
-\- Service port.
+- Service port.
 
-\- Endpoint ownership.
+- Endpoint ownership.
 
-\- Packet structure.
+- Packet structure.
 
-\- Communication direction.
+- Communication direction.
 
-\- Repeated payload characteristics.
+- Repeated payload characteristics.
 
-\- Available handshake information.
+- Available handshake information.
 
-\- Protocol dissector limitations.
+- Protocol dissector limitations.
 
 Uncertainty should be documented explicitly rather than replaced with unsupported protocol attribution.
 
@@ -640,17 +640,17 @@ The resulting records represented timestamps, process information, network addre
 
 Normalisation improves:
 
-\- Detection consistency.
+- Detection consistency.
 
-\- Data quality.
+- Data quality.
 
-\- Cross-source correlation.
+- Cross-source correlation.
 
-\- Automated processing.
+- Automated processing.
 
-\- Structured reporting.
+- Structured reporting.
 
-\- Investigative reproducibility.
+- Investigative reproducibility.
 
 Production normalisation pipelines should also validate missing fields, unexpected values and inconsistent timestamps.
 
@@ -672,17 +672,17 @@ Deduplication helps prevent misleading connection counts and inflated detection 
 
 Production correlation should additionally account for:
 
-\- Temporal proximity.
+- Temporal proximity.
 
-\- Process identifier reuse.
+- Process identifier reuse.
 
-\- Connection tuple reuse.
+- Connection tuple reuse.
 
-\- Host identity.
+- Host identity.
 
-\- Event ordering.
+- Event ordering.
 
-\- Repeated legitimate connections.
+- Repeated legitimate connections.
 
 The implemented laboratory correlation approach should not be applied indiscriminately across long observation periods.
 
@@ -702,23 +702,23 @@ The detection function generated a medium-severity alert when the configured con
 
 Detection engineering should consider:
 
-\- Detection objectives.
+- Detection objectives.
 
-\- Required telemetry.
+- Required telemetry.
 
-\- Grouping attributes.
+- Grouping attributes.
 
-\- Threshold selection.
+- Threshold selection.
 
-\- Observation windows.
+- Observation windows.
 
-\- Alert severity.
+- Alert severity.
 
-\- Expected false positives.
+- Expected false positives.
 
-\- Detection limitations.
+- Detection limitations.
 
-\- Operational response requirements.
+- Operational response requirements.
 
 Detection logic should be understandable, reproducible and maintainable.
 
@@ -758,19 +758,19 @@ Sliding observation windows support retrospective behavioural detection.
 
 Production implementations should additionally evaluate:
 
-\- Exact boundary conditions.
+- Exact boundary conditions.
 
-\- Delayed event ingestion.
+- Delayed event ingestion.
 
-\- Out-of-order records.
+- Out-of-order records.
 
-\- Time zone consistency.
+- Time zone consistency.
 
-\- Clock synchronisation.
+- Clock synchronisation.
 
-\- Persistent detection state.
+- Persistent detection state.
 
-\- Repeated alert suppression.
+- Repeated alert suppression.
 
 These additional conditions were not comprehensively validated during the project.
 
@@ -804,21 +804,21 @@ All eight produced their expected alert counts.
 
 The regression suite included:
 
-\- Single-connection activity.
+- Single-connection activity.
 
-\- Repeated destination port activity.
+- Repeated destination port activity.
 
-\- Below-threshold activity.
+- Below-threshold activity.
 
-\- Threshold-matching activity.
+- Threshold-matching activity.
 
-\- Temporal window separation.
+- Temporal window separation.
 
-\- Process isolation.
+- Process isolation.
 
-\- Earlier qualifying activity.
+- Earlier qualifying activity.
 
-\- UDP protocol exclusion.
+- UDP protocol exclusion.
 
 ### Professional Application
 
@@ -846,19 +846,19 @@ Independent regression execution completed with eight successful scenarios and a
 
 Reproducible security engineering benefits from:
 
-\- Version-controlled scripts.
+- Version-controlled scripts.
 
-\- Explicit dependencies.
+- Explicit dependencies.
 
-\- Relative repository paths.
+- Relative repository paths.
 
-\- Deterministic test fixtures.
+- Deterministic test fixtures.
 
-\- Documented execution procedures.
+- Documented execution procedures.
 
-\- Meaningful exit codes.
+- Meaningful exit codes.
 
-\- Repeatable acceptance criteria.
+- Repeatable acceptance criteria.
 
 These practices improve maintainability and support collaborative development.
 
@@ -900,15 +900,15 @@ The resulting alert was investigated and classified as benign laboratory activit
 
 SOC alert triage should distinguish between:
 
-\- Detection rule activation.
+- Detection rule activation.
 
-\- Suspicious activity.
+- Suspicious activity.
 
-\- Authorised activity.
+- Authorised activity.
 
-\- Confirmed malicious activity.
+- Confirmed malicious activity.
 
-\- Confirmed security incidents.
+- Confirmed security incidents.
 
 An analyst should investigate context before recommending containment or escalation.
 
@@ -922,11 +922,11 @@ Security detection results should be preserved in consistent and reviewable form
 
 The project produced three structured CSV reports:
 
-\- Regression test results.
+- Regression test results.
 
-\- Synthetic security alert.
+- Synthetic security alert.
 
-\- Controlled live security alert.
+- Controlled live security alert.
 
 The exported reports were reimported to verify record counts and selected attributes.
 
@@ -934,17 +934,17 @@ The exported reports were reimported to verify record counts and selected attrib
 
 Structured reporting supports:
 
-\- Security alert review.
+- Security alert review.
 
-\- Investigation handover.
+- Investigation handover.
 
-\- Detection validation.
+- Detection validation.
 
-\- Audit traceability.
+- Audit traceability.
 
-\- Security metrics.
+- Security metrics.
 
-\- Future system integration.
+- Future system integration.
 
 Production reporting should also consider schema versioning, access controls, data retention and sensitive information handling.
 
@@ -966,17 +966,17 @@ Final validation confirmed that no laboratory listeners remained active.
 
 Security testing should include:
 
-\- Initial configuration verification.
+- Initial configuration verification.
 
-\- Authorised change scope.
+- Authorised change scope.
 
-\- Temporary configuration documentation.
+- Temporary configuration documentation.
 
-\- Defined rollback procedures.
+- Defined rollback procedures.
 
-\- Post-test verification.
+- Post-test verification.
 
-\- Evidence of successful restoration.
+- Evidence of successful restoration.
 
 These practices reduce the risk of unintended operational changes.
 
@@ -996,21 +996,21 @@ The complete capture therefore contained unrelated traffic.
 
 Public portfolio evidence should be reviewed for:
 
-\- Private network addresses.
+- Private network addresses.
 
-\- Hardware addresses.
+- Hardware addresses.
 
-\- User account identifiers.
+- User account identifiers.
 
-\- Personal filesystem paths.
+- Personal filesystem paths.
 
-\- Authentication information.
+- Authentication information.
 
-\- Session-related identifiers.
+- Session-related identifiers.
 
-\- Unrelated network communications.
+- Unrelated network communications.
 
-\- Sensitive endpoint configuration details.
+- Sensitive endpoint configuration details.
 
 Raw unsanitised packet captures and security event exports should not be publicly distributed.
 
@@ -1024,13 +1024,13 @@ The portfolio preparation process identified formatting corruption introduced du
 
 Observed issues included:
 
-\- Escaped Markdown formatting characters.
+- Escaped Markdown formatting characters.
 
-\- Broken Markdown table continuity.
+- Broken Markdown table continuity.
 
-\- HTML whitespace entities.
+- HTML whitespace entities.
 
-\- Altered regular expression characters.
+- Altered regular expression characters.
 
 Targeted corrections and structural validation procedures were introduced.
 
@@ -1038,17 +1038,17 @@ Targeted corrections and structural validation procedures were introduced.
 
 Security documentation should undergo:
 
-\- Technical content review.
+- Technical content review.
 
-\- Formatting validation.
+- Formatting validation.
 
-\- Code example reconciliation.
+- Code example reconciliation.
 
-\- Evidence reference verification.
+- Evidence reference verification.
 
-\- Sensitive information review.
+- Sensitive information review.
 
-\- Final rendering inspection.
+- Final rendering inspection.
 
 A successful structural validation does not independently establish complete technical accuracy.
 
@@ -1062,17 +1062,17 @@ Throughout the project, potentially suspicious observations were assessed alongs
 
 The investigation distinguished between:
 
-\- Directly observed facts.
+- Directly observed facts.
 
-\- Supporting contextual evidence.
+- Supporting contextual evidence.
 
-\- Investigative hypotheses.
+- Investigative hypotheses.
 
-\- Probable explanations.
+- Probable explanations.
 
-\- Unresolved attribution.
+- Unresolved attribution.
 
-\- Confirmed security findings.
+- Confirmed security findings.
 
 ### Professional Application
 
@@ -1088,25 +1088,25 @@ Data analytics methodologies are directly transferable to security operations.
 
 The project applied analytical techniques including:
 
-\- Data extraction.
+- Data extraction.
 
-\- Data transformation.
+- Data transformation.
 
-\- Data validation.
+- Data validation.
 
-\- Data normalisation.
+- Data normalisation.
 
-\- Grouping and aggregation.
+- Grouping and aggregation.
 
-\- Distinct value counting.
+- Distinct value counting.
 
-\- Temporal analysis.
+- Temporal analysis.
 
-\- Ratio analysis.
+- Ratio analysis.
 
-\- Data quality assessment.
+- Data quality assessment.
 
-\- Structured reporting.
+- Structured reporting.
 
 These techniques supported network investigations and behavioural detection engineering.
 
@@ -1249,31 +1249,31 @@ They must not be interpreted as production SOC performance indicators.
 
 The project had the following limitations:
 
-\- Short baseline observation period.
+- Short baseline observation period.
 
-\- Incomplete historical process attribution.
+- Incomplete historical process attribution.
 
-\- Limited visibility into encrypted application payloads.
+- Limited visibility into encrypted application payloads.
 
-\- Incomplete protocol handshake visibility for selected communications.
+- Incomplete protocol handshake visibility for selected communications.
 
-\- Limited endpoint IOC search scope.
+- Limited endpoint IOC search scope.
 
-\- No independently labelled production threat dataset.
+- No independently labelled production threat dataset.
 
-\- No confirmed malicious network activity.
+- No confirmed malicious network activity.
 
-\- No comprehensive blocked connection detection.
+- No comprehensive blocked connection detection.
 
-\- No continuous monitoring service.
+- No continuous monitoring service.
 
-\- No production SIEM integration.
+- No production SIEM integration.
 
-\- No production-scale performance benchmarking.
+- No production-scale performance benchmarking.
 
-\- Supplementary Wireshark filters not fully validated.
+- Supplementary Wireshark filters not fully validated.
 
-\- Final evidence availability and publication sanitisation requiring verification.
+- Final evidence availability and publication sanitisation requiring verification.
 
 These limitations define the scope of the demonstrated competencies and the opportunities for future development.
 
@@ -1307,7 +1307,7 @@ The most significant professional lesson was that effective cybersecurity invest
 
 The project provides a foundation for continued professional development in Security Operations Centre environments and related cybersecurity disciplines.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

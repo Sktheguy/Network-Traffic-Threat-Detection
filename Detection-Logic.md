@@ -18,33 +18,33 @@ The implementation is a batch-based detection prototype rather than a continuous
 
 ## 2. Detection Engineering Objectives
 
-\- Develop a reusable behavioural security detection function.
+- Develop a reusable behavioural security detection function.
 
-\- Understand Windows Filtering Platform security telemetry.
+- Understand Windows Filtering Platform security telemetry.
 
-\- Extract structured information from Windows Security events.
+- Extract structured information from Windows Security events.
 
-\- Normalise network connection telemetry.
+- Normalise network connection telemetry.
 
-\- Correlate related inbound and outbound events.
+- Correlate related inbound and outbound events.
 
-\- Prevent duplicate event records from inflating connection counts.
+- Prevent duplicate event records from inflating connection counts.
 
-\- Implement configurable sliding-window detection logic.
+- Implement configurable sliding-window detection logic.
 
-\- Identify distinct TCP destination ports.
+- Identify distinct TCP destination ports.
 
-\- Generate structured security alerts.
+- Generate structured security alerts.
 
-\- Validate positive and negative detection scenarios.
+- Validate positive and negative detection scenarios.
 
-\- Conduct independent script execution tests.
+- Conduct independent script execution tests.
 
-\- Validate detection logic against controlled live telemetry.
+- Validate detection logic against controlled live telemetry.
 
-\- Export security alerts and regression results.
+- Export security alerts and regression results.
 
-\- Document operational limitations and future improvements.
+- Document operational limitations and future improvements.
 
 ## 3. Detection Rule Specification
 
@@ -77,15 +77,15 @@ Network port scanning may be associated with attempts to identify accessible net
 
 Potential adversary objectives include:
 
-\- Network reconnaissance.
+- Network reconnaissance.
 
-\- Service discovery.
+- Service discovery.
 
-\- Identification of accessible systems.
+- Identification of accessible systems.
 
-\- Identification of potentially vulnerable services.
+- Identification of potentially vulnerable services.
 
-\- Preparation for subsequent unauthorised activity.
+- Preparation for subsequent unauthorised activity.
 
 However, communication with multiple destination ports can also occur during legitimate administrative and application activity.
 
@@ -120,17 +120,17 @@ Wireshark captured and independently verified the controlled TCP communications.
 
 Packet-level evidence supported:
 
-\- TCP connection initiation verification.
+- TCP connection initiation verification.
 
-\- SYN packet identification.
+- SYN packet identification.
 
-\- SYN-ACK response verification.
+- SYN-ACK response verification.
 
-\- TCP three-way handshake validation.
+- TCP three-way handshake validation.
 
-\- Destination port verification.
+- Destination port verification.
 
-\- Communication timing analysis.
+- Communication timing analysis.
 
 ### 6.2 Endpoint Security Telemetry
 
@@ -138,25 +138,25 @@ Windows Filtering Platform generated security events describing permitted networ
 
 These events provided:
 
-\- Process identifiers.
+- Process identifiers.
 
-\- Application paths.
+- Application paths.
 
-\- Source addresses.
+- Source addresses.
 
-\- Source ports.
+- Source ports.
 
-\- Destination addresses.
+- Destination addresses.
 
-\- Destination ports.
+- Destination ports.
 
-\- Transport protocol information.
+- Transport protocol information.
 
-\- Connection direction.
+- Connection direction.
 
-\- Event timestamps.
+- Event timestamps.
 
-\- Event record identifiers.
+- Event record identifiers.
 
 ### 6.3 Processing Architecture
 
@@ -275,21 +275,21 @@ Successful connection auditing can generate substantial event volumes.
 
 Production deployment would require consideration of:
 
-\- Security event log capacity.
+- Security event log capacity.
 
-\- Event retention policies.
+- Event retention policies.
 
-\- Collection infrastructure.
+- Collection infrastructure.
 
-\- Endpoint performance.
+- Endpoint performance.
 
-\- Storage requirements.
+- Storage requirements.
 
-\- Data privacy.
+- Data privacy.
 
-\- Telemetry filtering.
+- Telemetry filtering.
 
-\- Operational monitoring requirements.
+- Operational monitoring requirements.
 
 ## 9. Security Event Extraction
 
@@ -348,17 +348,17 @@ Retrieved security events were filtered against the known laboratory connection 
 
 Matching criteria included:
 
-\- Expected PowerShell process identifier.
+- Expected PowerShell process identifier.
 
-\- Expected source address.
+- Expected source address.
 
-\- Expected source port.
+- Expected source port.
 
-\- Expected destination address.
+- Expected destination address.
 
-\- Expected destination port.
+- Expected destination port.
 
-\- TCP protocol identifier.
+- TCP protocol identifier.
 
 ### 11.1 Filtering Results
 
@@ -441,21 +441,21 @@ Counting every event as a separate connection would inflate the number of logica
 
 Events were grouped using the following attributes:
 
-\- ProcessID.
+- ProcessID.
 
-\- Application.
+- Application.
 
-\- SourceIP.
+- SourceIP.
 
-\- SourcePort.
+- SourcePort.
 
-\- DestinationIP.
+- DestinationIP.
 
-\- DestinationPort.
+- DestinationPort.
 
-\- Protocol.
+- Protocol.
 
-\- Action.
+- Action.
 
 Matching records were consolidated into a logical connection object.
 
@@ -621,33 +621,33 @@ It is not a persistent cross-execution alert suppression mechanism.
 
 The implemented algorithm follows this sequence:
 
-1\. Accept normalised connection records.
+1. Accept normalised connection records.
 
-2\. Retain records classified as TCP.
+2. Retain records classified as TCP.
 
-3\. Group records by process ID, source IP and destination IP.
+3. Group records by process ID, source IP and destination IP.
 
-4\. Sort each group by timestamp.
+4. Sort each group by timestamp.
 
-5\. Evaluate each connection timestamp.
+5. Evaluate each connection timestamp.
 
-6\. Calculate the beginning of the sliding window.
+6. Calculate the beginning of the sliding window.
 
-7\. Select connections within the inclusive window boundaries.
+7. Select connections within the inclusive window boundaries.
 
-8\. Extract destination port values.
+8. Extract destination port values.
 
-9\. Remove duplicate destination port values.
+9. Remove duplicate destination port values.
 
-10\. Count distinct destination ports.
+10. Count distinct destination ports.
 
-11\. Compare the count against the configured threshold.
+11. Compare the count against the configured threshold.
 
-12\. Generate a structured alert when the threshold is satisfied.
+12. Generate a structured alert when the threshold is satisfied.
 
-13\. Stop evaluating additional windows for the qualifying group.
+13. Stop evaluating additional windows for the qualifying group.
 
-14\. Continue evaluating remaining groups.
+14. Continue evaluating remaining groups.
 
 ## 19. Detection Pseudocode
 
@@ -802,21 +802,21 @@ This classification was selected to represent potentially suspicious network ser
 
 The current implementation does not dynamically calculate severity using:
 
-\- Destination criticality.
+- Destination criticality.
 
-\- Threat intelligence reputation.
+- Threat intelligence reputation.
 
-\- Process reputation.
+- Process reputation.
 
-\- Asset sensitivity.
+- Asset sensitivity.
 
-\- Connection success or failure ratios.
+- Connection success or failure ratios.
 
-\- User identity.
+- User identity.
 
-\- Historical behavioural baselines.
+- Historical behavioural baselines.
 
-\- Additional endpoint security alerts.
+- Additional endpoint security alerts.
 
 Dynamic risk scoring represents a potential future enhancement.
 
@@ -826,21 +826,21 @@ The detection engine was evaluated against eight defined test scenarios.
 
 The test scenarios examined:
 
-\- Normal single-connection behaviour.
+- Normal single-connection behaviour.
 
-\- Repeated communication with one destination port.
+- Repeated communication with one destination port.
 
-\- Behaviour below the detection threshold.
+- Behaviour below the detection threshold.
 
-\- Behaviour meeting the detection threshold.
+- Behaviour meeting the detection threshold.
 
-\- Connections distributed outside the observation window.
+- Connections distributed outside the observation window.
 
-\- Process isolation.
+- Process isolation.
 
-\- Earlier qualifying activity within a larger batch.
+- Earlier qualifying activity within a larger batch.
 
-\- Exclusion of UDP traffic.
+- Exclusion of UDP traffic.
 
 ### 23.1 Regression Test Results
 
@@ -1018,7 +1018,7 @@ It does not require live Windows Security event retrieval.
 
 From the repository root:
 
-    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ".\\tests\\Test-PortScan-Detector.ps1"
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ".\tests\Test-PortScan-Detector.ps1"
 
 ### 28.2 Independent Execution Results
 
@@ -1242,21 +1242,21 @@ The implemented detection rule may identify legitimate activities that communica
 
 Potential examples include:
 
-\- Authorised vulnerability assessments.
+- Authorised vulnerability assessments.
 
-\- Network administration utilities.
+- Network administration utilities.
 
-\- Application diagnostics.
+- Application diagnostics.
 
-\- Service discovery mechanisms.
+- Service discovery mechanisms.
 
-\- Infrastructure monitoring.
+- Infrastructure monitoring.
 
-\- Automated integration testing.
+- Automated integration testing.
 
-\- Security laboratory experiments.
+- Security laboratory experiments.
 
-\- Legitimate applications using multiple service ports.
+- Legitimate applications using multiple service ports.
 
 The controlled live experiment itself demonstrates that authorised activity can satisfy the detection condition.
 
@@ -1268,23 +1268,23 @@ The current detection logic may fail to identify activity that does not satisfy 
 
 Potential coverage limitations include:
 
-\- Scanning activity below the configured threshold.
+- Scanning activity below the configured threshold.
 
-\- Activity distributed across observation windows.
+- Activity distributed across observation windows.
 
-\- Activity distributed across multiple processes.
+- Activity distributed across multiple processes.
 
-\- Activity distributed across multiple destination hosts.
+- Activity distributed across multiple destination hosts.
 
-\- UDP-based scanning.
+- UDP-based scanning.
 
-\- Blocked connection attempts.
+- Blocked connection attempts.
 
-\- Unsuccessful connection attempts without suitable telemetry.
+- Unsuccessful connection attempts without suitable telemetry.
 
-\- Missing or incomplete security event records.
+- Missing or incomplete security event records.
 
-\- Incorrectly normalised input records.
+- Incorrectly normalised input records.
 
 These limitations describe the boundaries of the implemented detection model.
 
@@ -1302,19 +1302,19 @@ Production-scale performance was not benchmarked.
 
 Potential optimisation approaches include:
 
-\- Incremental sliding-window processing.
+- Incremental sliding-window processing.
 
-\- Efficient timestamp-ordered queues.
+- Efficient timestamp-ordered queues.
 
-\- Destination port frequency tracking.
+- Destination port frequency tracking.
 
-\- Streaming event processing.
+- Streaming event processing.
 
-\- Persistent detection state.
+- Persistent detection state.
 
-\- Indexed telemetry storage.
+- Indexed telemetry storage.
 
-\- Parallel processing where appropriate.
+- Parallel processing where appropriate.
 
 These enhancements were not implemented during the current project.
 
@@ -1324,17 +1324,17 @@ The controlled experiment temporarily modified Windows audit configuration and p
 
 Following testing:
 
-\- Successful connection auditing was disabled.
+- Successful connection auditing was disabled.
 
-\- Failure auditing remained enabled.
+- Failure auditing remained enabled.
 
-\- The original audit configuration was verified.
+- The original audit configuration was verified.
 
-\- The temporary process execution policy was restored.
+- The temporary process execution policy was restored.
 
-\- Remaining laboratory listeners were checked.
+- Remaining laboratory listeners were checked.
 
-\- No remaining listeners were identified on the laboratory ports.
+- No remaining listeners were identified on the laboratory ports.
 
 The project did not require permanent relaxation of system-wide PowerShell execution policy.
 
@@ -1342,47 +1342,47 @@ Raw packet captures and unsanitised security evidence must not be published.
 
 ## 38. Detection Engineering Limitations
 
-\- The implementation is batch-based rather than continuously running.
+- The implementation is batch-based rather than continuously running.
 
-\- The core detection function does not directly collect security events.
+- The core detection function does not directly collect security events.
 
-\- Telemetry preprocessing was performed separately.
+- Telemetry preprocessing was performed separately.
 
-\- Live event filtering relied on known laboratory connection tuples.
+- Live event filtering relied on known laboratory connection tuples.
 
-\- Event correlation was validated within isolated laboratory conditions.
+- Event correlation was validated within isolated laboratory conditions.
 
-\- The current implementation assumes correctly normalised input records.
+- The current implementation assumes correctly normalised input records.
 
-\- Comprehensive malformed-input validation was not implemented.
+- Comprehensive malformed-input validation was not implemented.
 
-\- Only TCP connection records are evaluated.
+- Only TCP connection records are evaluated.
 
-\- Live validation used permitted connection events.
+- Live validation used permitted connection events.
 
-\- Blocked and unsuccessful scanning coverage was not established.
+- Blocked and unsuccessful scanning coverage was not established.
 
-\- Detection thresholds were selected for laboratory testing.
+- Detection thresholds were selected for laboratory testing.
 
-\- Production behavioural baselines were not established.
+- Production behavioural baselines were not established.
 
-\- Severity classification is fixed.
+- Severity classification is fixed.
 
-\- Only the first qualifying alert per group is emitted during a batch.
+- Only the first qualifying alert per group is emitted during a batch.
 
-\- Persistent alert suppression was not implemented.
+- Persistent alert suppression was not implemented.
 
-\- Process identifier reuse safeguards were not implemented.
+- Process identifier reuse safeguards were not implemented.
 
-\- Production-scale performance was not evaluated.
+- Production-scale performance was not evaluated.
 
-\- No automated threat intelligence enrichment was implemented.
+- No automated threat intelligence enrichment was implemented.
 
-\- No production SIEM integration was implemented.
+- No production SIEM integration was implemented.
 
-\- No malicious scanning dataset was used.
+- No malicious scanning dataset was used.
 
-\- Real-world detection precision and recall were not measured.
+- Real-world detection precision and recall were not measured.
 
 The successful laboratory results must be interpreted within these boundaries.
 
@@ -1468,51 +1468,51 @@ Actual file availability, screenshot contents and sanitisation must be verified 
 
 The project demonstrated practical experience in:
 
-\- Security detection engineering.
+- Security detection engineering.
 
-\- PowerShell function development.
+- PowerShell function development.
 
-\- Windows Security event analysis.
+- Windows Security event analysis.
 
-\- Windows Filtering Platform telemetry investigation.
+- Windows Filtering Platform telemetry investigation.
 
-\- Structured XML event parsing.
+- Structured XML event parsing.
 
-\- Security telemetry normalisation.
+- Security telemetry normalisation.
 
-\- Event correlation and deduplication.
+- Event correlation and deduplication.
 
-\- Sliding-window behavioural analysis.
+- Sliding-window behavioural analysis.
 
-\- Distinct destination port counting.
+- Distinct destination port counting.
 
-\- Configurable detection threshold implementation.
+- Configurable detection threshold implementation.
 
-\- Structured security alert generation.
+- Structured security alert generation.
 
-\- Regression test development.
+- Regression test development.
 
-\- Positive and negative detection testing.
+- Positive and negative detection testing.
 
-\- Static script syntax validation.
+- Static script syntax validation.
 
-\- Independent script execution.
+- Independent script execution.
 
-\- Controlled live detection validation.
+- Controlled live detection validation.
 
-\- Wireshark packet-level verification.
+- Wireshark packet-level verification.
 
-\- CSV security reporting.
+- CSV security reporting.
 
-\- MITRE ATT&CK contextual mapping.
+- MITRE ATT&CK contextual mapping.
 
-\- False-positive and false-negative analysis.
+- False-positive and false-negative analysis.
 
-\- SOC alert triage and disposition.
+- SOC alert triage and disposition.
 
-\- Security configuration restoration.
+- Security configuration restoration.
 
-\- Technical documentation and evidence management.
+- Technical documentation and evidence management.
 
 These competencies were demonstrated within an independent cybersecurity laboratory.
 
@@ -1576,7 +1576,7 @@ Laboratory security configuration restoration: PASS.
 
 Overall detection prototype status: Successfully implemented and laboratory validated.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

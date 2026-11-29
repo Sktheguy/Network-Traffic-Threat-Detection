@@ -30,23 +30,23 @@ The primary objective is to identify potentially suspicious network behaviour, c
 
 - Microsoft Windows
 
-\- Wireshark
+- Wireshark
 
-\- Npcap
+- Npcap
 
-\- Windows PowerShell
+- Windows PowerShell
 
-\- Windows Defender Firewall
+- Windows Defender Firewall
 
-\- Windows Filtering Platform (WFP)
+- Windows Filtering Platform (WFP)
 
-\- Windows Security Event Logs
+- Windows Security Event Logs
 
-\- VirusTotal
+- VirusTotal
 
-\- CSV-based security reporting
+- CSV-based security reporting
 
-\- GitHub
+- GitHub
 
 ## Investigation Methodology
 
@@ -84,15 +84,15 @@ Investigated external IP addresses and associated malware indicators using Virus
 
 Conducted targeted endpoint investigations involving:
 
-\- Process enumeration
+- Process enumeration
 
-\- Executable digital signature verification
+- Executable digital signature verification
 
-\- SHA-256 file hashing
+- SHA-256 file hashing
 
-\- Indicator of compromise matching
+- Indicator of compromise matching
 
-\- Endpoint security posture assessment
+- Endpoint security posture assessment
 
 Threat intelligence associations were evaluated in context to avoid unsupported conclusions based solely on shared infrastructure.
 
@@ -110,17 +110,17 @@ Collected Windows Filtering Platform Event ID 5156 records and correlated them w
 
 Implemented structured security data processing through:
 
-\- XML event parsing
+- XML event parsing
 
-\- Process-level network attribution
+- Process-level network attribution
 
-\- Security telemetry normalisation
+- Security telemetry normalisation
 
-\- Multi-attribute event correlation
+- Multi-attribute event correlation
 
-\- Connection-level deduplication
+- Connection-level deduplication
 
-\- Original event record preservation
+- Original event record preservation
 
 ### 8. Behavioural Detection Engineering
 
@@ -185,21 +185,21 @@ not a continuous production monitoring service.
 
 The detection engine was evaluated through eight automated regression scenarios covering:
 
-\- Single-connection activity
+- Single-connection activity
 
-\- Repeated connections to the same port
+- Repeated connections to the same port
 
-\- Activity below the detection threshold
+- Activity below the detection threshold
 
-\- Activity meeting the detection threshold
+- Activity meeting the detection threshold
 
-\- Activity exceeding the detection time window
+- Activity exceeding the detection time window
 
-\- Process-level separation
+- Process-level separation
 
-\- Earlier qualifying connection bursts
+- Earlier qualifying connection bursts
 
-\- UDP protocol exclusion
+- UDP protocol exclusion
 
 All eight regression scenarios passed.
 
@@ -323,41 +323,41 @@ Wireshark packet captures and Windows Filtering Platform security events were se
 
 From the repository root, execute the following command using Windows PowerShell:
 
-    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ".\\tests\\Test-PortScan-Detector.ps1"
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ".\tests\Test-PortScan-Detector.ps1"
 
 The test suite evaluates the saved detection function against predefined synthetic scenarios and reports the validation results.
 
 ## Technical Competencies Demonstrated
 
-\- Security Operations Centre fundamentals
+- Security Operations Centre fundamentals
 
-\- Network traffic analysis and network forensics
+- Network traffic analysis and network forensics
 
-\- TCP/IP protocol investigation
+- TCP/IP protocol investigation
 
-\- TLS fingerprint analysis
+- TLS fingerprint analysis
 
-\- DNS threat hunting
+- DNS threat hunting
 
-\- Threat intelligence and IOC investigation
+- Threat intelligence and IOC investigation
 
-\- Windows Security Event Log analysis
+- Windows Security Event Log analysis
 
-\- Windows Filtering Platform telemetry analysis
+- Windows Filtering Platform telemetry analysis
 
-\- PowerShell scripting and automation
+- PowerShell scripting and automation
 
-\- Behavioural detection engineering
+- Behavioural detection engineering
 
-\- Security data extraction and transformation
+- Security data extraction and transformation
 
-\- Event correlation and deduplication
+- Event correlation and deduplication
 
-\- Automated detection regression testing
+- Automated detection regression testing
 
-\- Security alert generation and reporting
+- Security alert generation and reporting
 
-\- Evidence-based security investigation
+- Evidence-based security investigation
 
 ## Limitations
 
@@ -385,7 +385,7 @@ This project demonstrates the integration of network forensics, security telemet
 
 It establishes a practical foundation for security monitoring, alert investigation, detection development and future SIEM integration.
 
-\---
+---
 
 *Independent Cybersecurity Portfolio Project | November 2026*
 

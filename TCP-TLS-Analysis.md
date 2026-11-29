@@ -14,25 +14,25 @@ A subsequent controlled laboratory experiment successfully validated five comple
 
 ## 2. Investigation Objectives
 
-\- Analyse TCP connection establishment and termination.
+- Analyse TCP connection establishment and termination.
 
-\- Investigate TCP sequence and acknowledgement behaviour.
+- Investigate TCP sequence and acknowledgement behaviour.
 
-\- Identify retransmissions and duplicate acknowledgements.
+- Identify retransmissions and duplicate acknowledgements.
 
-\- Reconstruct selected TCP communication streams.
+- Reconstruct selected TCP communication streams.
 
-\- Investigate unusual outbound traffic patterns.
+- Investigate unusual outbound traffic patterns.
 
-\- Examine TLS Client Hello and Server Hello messages.
+- Examine TLS Client Hello and Server Hello messages.
 
-\- Identify supported and negotiated cryptographic parameters.
+- Identify supported and negotiated cryptographic parameters.
 
-\- Evaluate encrypted communication characteristics.
+- Evaluate encrypted communication characteristics.
 
-\- Correlate packet-level evidence with operating system security telemetry.
+- Correlate packet-level evidence with operating system security telemetry.
 
-\- Distinguish protocol anomalies from confirmed security threats.
+- Distinguish protocol anomalies from confirmed security threats.
 
 ## 3. Technical Environment
 
@@ -113,23 +113,23 @@ TCP stream reconstruction was used to isolate related packets and investigate in
 
 Selected streams were examined for:
 
-\- Connection establishment.
+- Connection establishment.
 
-\- Packet direction.
+- Packet direction.
 
-\- TCP flags.
+- TCP flags.
 
-\- Sequence and acknowledgement numbers.
+- Sequence and acknowledgement numbers.
 
-\- Transport payload lengths.
+- Transport payload lengths.
 
-\- Retransmissions.
+- Retransmissions.
 
-\- Duplicate acknowledgements.
+- Duplicate acknowledgements.
 
-\- Connection termination.
+- Connection termination.
 
-\- Encrypted application traffic.
+- Encrypted application traffic.
 
 Wireshark TCP stream identifiers were treated separately from IPv4 conversation and TLS stream identifiers.
 
@@ -188,15 +188,15 @@ The similar burst sizes and outbound traffic asymmetry were investigated as poss
 
 However:
 
-\- Only two comparable bursts were observed.
+- Only two comparable bursts were observed.
 
-\- Encrypted application contents were unavailable.
+- Encrypted application contents were unavailable.
 
-\- Packet capture batching could influence observed timing.
+- Packet capture batching could influence observed timing.
 
-\- Historical process attribution was incomplete.
+- Historical process attribution was incomplete.
 
-\- No definitive periodic communication pattern was established.
+- No definitive periodic communication pattern was established.
 
 The evidence was insufficient to confirm command-and-control beaconing or data exfiltration.
 
@@ -293,23 +293,23 @@ The Client Hello message was reconstructed and inspected in frame 233.
 
 The Client Hello contained information relating to:
 
-\- Supported TLS versions.
+- Supported TLS versions.
 
-\- Supported cipher suites.
+- Supported cipher suites.
 
-\- Supported cryptographic groups.
+- Supported cryptographic groups.
 
-\- Key share parameters.
+- Key share parameters.
 
-\- Server Name Indication.
+- Server Name Indication.
 
-\- Application-Layer Protocol Negotiation.
+- Application-Layer Protocol Negotiation.
 
-\- Pre-shared key negotiation.
+- Pre-shared key negotiation.
 
-\- Encrypted Client Hello-related extension information.
+- Encrypted Client Hello-related extension information.
 
-\- GREASE values.
+- GREASE values.
 
 The presence of an extension does not independently establish that its associated capability was successfully negotiated or used.
 
@@ -368,9 +368,9 @@ The cipher suite alone does not establish endpoint trustworthiness or the legiti
 
 The Client Hello advertised key share capabilities that included:
 
-\- X25519MLKEM768.
+- X25519MLKEM768.
 
-\- X25519.
+- X25519.
 
 The Server Hello selected X25519.
 
@@ -589,45 +589,45 @@ Evidence references remain subject to availability verification and privacy sani
 
 ## 22. Investigation Limitations
 
-\- The original network baseline covered approximately 42 seconds.
+- The original network baseline covered approximately 42 seconds.
 
-\- Some observed connections were established before packet acquisition began.
+- Some observed connections were established before packet acquisition began.
 
-\- Encrypted application payloads were not decrypted.
+- Encrypted application payloads were not decrypted.
 
-\- Historical process attribution was incomplete.
+- Historical process attribution was incomplete.
 
-\- TLS fingerprints do not uniquely identify applications.
+- TLS fingerprints do not uniquely identify applications.
 
-\- Advertised TLS capabilities do not necessarily represent negotiated parameters.
+- Advertised TLS capabilities do not necessarily represent negotiated parameters.
 
-\- The intended restrictive capture filter was not successfully applied during the final live experiment.
+- The intended restrictive capture filter was not successfully applied during the final live experiment.
 
-\- Unrelated captured traffic was excluded using display filters.
+- Unrelated captured traffic was excluded using display filters.
 
-\- Controlled live validation involved successful loopback connections only.
+- Controlled live validation involved successful loopback connections only.
 
-\- Failed and blocked TCP connection detection was not validated.
+- Failed and blocked TCP connection detection was not validated.
 
-\- Laboratory results do not establish production detection performance.
+- Laboratory results do not establish production detection performance.
 
 ## 23. Recommendations
 
-1\. Extend network monitoring across representative observation periods.
+1. Extend network monitoring across representative observation periods.
 
-2\. Correlate TCP and TLS observations with process-level endpoint telemetry.
+2. Correlate TCP and TLS observations with process-level endpoint telemetry.
 
-3\. Establish application-specific communication baselines.
+3. Establish application-specific communication baselines.
 
-4\. Investigate repeated communication patterns across longer time windows.
+4. Investigate repeated communication patterns across longer time windows.
 
-5\. Combine TLS fingerprints with independent contextual indicators.
+5. Combine TLS fingerprints with independent contextual indicators.
 
-6\. Validate capture filters before initiating controlled experiments.
+6. Validate capture filters before initiating controlled experiments.
 
-7\. Expand detection coverage to blocked and unsuccessful connection attempts.
+7. Expand detection coverage to blocked and unsuccessful connection attempts.
 
-8\. Maintain privacy-aware packet acquisition and evidence retention procedures.
+8. Maintain privacy-aware packet acquisition and evidence retention procedures.
 
 ## 24. Conclusion
 
@@ -649,7 +649,7 @@ Controlled TCP lifecycle validation: PASS.
 
 Controlled live multi-port handshake validation: PASS.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

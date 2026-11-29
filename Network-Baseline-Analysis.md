@@ -10,19 +10,19 @@ The baseline provides foundational context for subsequent threat hunting, networ
 
 ## 2. Investigation Objectives
 
-\- Establish an initial network traffic baseline.
+- Establish an initial network traffic baseline.
 
-\- Identify dominant network and transport protocols.
+- Identify dominant network and transport protocols.
 
-\- Analyse network endpoints and communication patterns.
+- Analyse network endpoints and communication patterns.
 
-\- Examine inbound and outbound traffic distributions.
+- Examine inbound and outbound traffic distributions.
 
-\- Identify unusual network behaviour.
+- Identify unusual network behaviour.
 
-\- Prioritise suspicious communications for further investigation.
+- Prioritise suspicious communications for further investigation.
 
-\- Distinguish observed anomalies from confirmed security threats.
+- Distinguish observed anomalies from confirmed security threats.
 
 ## 3. Capture Environment
 
@@ -188,17 +188,17 @@ It does not necessarily represent the complete lifetime of an established networ
 
 The IPv4 conversation involving 104.18.32.47 contained:
 
-\- 44 observed packets.
+- 44 observed packets.
 
-\- 21 outbound packets.
+- 21 outbound packets.
 
-\- 23 inbound packets.
+- 23 inbound packets.
 
-\- Approximately 19 kB of outbound traffic.
+- Approximately 19 kB of outbound traffic.
 
-\- Approximately 3 kB of inbound traffic.
+- Approximately 3 kB of inbound traffic.
 
-\- An observed conversation duration of approximately 40.85 seconds.
+- An observed conversation duration of approximately 40.85 seconds.
 
 The outbound-heavy communication pattern was selected for further TCP stream analysis and threat intelligence enrichment.
 
@@ -321,41 +321,41 @@ Evidence references identify laboratory artefacts and remain subject to availabi
 
 The following limitations apply to the established baseline:
 
-\- The capture duration was approximately 42 seconds.
+- The capture duration was approximately 42 seconds.
 
-\- Only the selected network interface was monitored.
+- Only the selected network interface was monitored.
 
-\- The capture may contain connections established before monitoring began.
+- The capture may contain connections established before monitoring began.
 
-\- Encrypted application payloads were not decrypted.
+- Encrypted application payloads were not decrypted.
 
-\- Historical process attribution was incomplete.
+- Historical process attribution was incomplete.
 
-\- Some traffic volumes were rounded by the statistics interface.
+- Some traffic volumes were rounded by the statistics interface.
 
-\- The baseline does not represent long-term workstation behaviour.
+- The baseline does not represent long-term workstation behaviour.
 
-\- The absence of observed malicious activity does not establish the absence of compromise.
+- The absence of observed malicious activity does not establish the absence of compromise.
 
-\- Reported zero packet drops do not guarantee complete visibility of all network activity.
+- Reported zero packet drops do not guarantee complete visibility of all network activity.
 
 ## 15. Recommendations
 
-1\. Extend baseline monitoring across multiple observation periods.
+1. Extend baseline monitoring across multiple observation periods.
 
-2\. Establish normal communication patterns for individual applications.
+2. Establish normal communication patterns for individual applications.
 
-3\. Correlate packet captures with process-level security telemetry.
+3. Correlate packet captures with process-level security telemetry.
 
-4\. Monitor changes in destination ports and external endpoints.
+4. Monitor changes in destination ports and external endpoints.
 
-5\. Investigate unusual outbound traffic using multiple independent indicators.
+5. Investigate unusual outbound traffic using multiple independent indicators.
 
-6\. Establish historical DNS and connection telemetry where appropriate.
+6. Establish historical DNS and connection telemetry where appropriate.
 
-7\. Develop behavioural detection thresholds using representative traffic.
+7. Develop behavioural detection thresholds using representative traffic.
 
-8\. Apply privacy-aware packet capture and evidence retention procedures.
+8. Apply privacy-aware packet capture and evidence retention procedures.
 
 ## 16. Conclusion
 
@@ -375,7 +375,7 @@ The baseline provided the foundation for subsequent TCP and TLS analysis, DNS th
 
 **Confirmed malicious activity:** None established within the baseline scope.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

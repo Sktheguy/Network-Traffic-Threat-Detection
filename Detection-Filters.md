@@ -14,23 +14,23 @@ Wireshark display filters isolate relevant packet observations. They do not inde
 
 ## 2. Catalogue Objectives
 
-\- Establish a reusable network investigation reference.
+- Establish a reusable network investigation reference.
 
-\- Document practical Wireshark display filters.
+- Document practical Wireshark display filters.
 
-\- Support repeatable network threat hunting.
+- Support repeatable network threat hunting.
 
-\- Identify relevant network protocol characteristics.
+- Identify relevant network protocol characteristics.
 
-\- Support investigation of suspicious communication patterns.
+- Support investigation of suspicious communication patterns.
 
-\- Assist SOC alert triage.
+- Assist SOC alert triage.
 
-\- Support packet-level detection validation.
+- Support packet-level detection validation.
 
-\- Document investigative results and limitations.
+- Document investigative results and limitations.
 
-\- Distinguish suspicious indicators from confirmed incidents.
+- Distinguish suspicious indicators from confirmed incidents.
 
 ## 3. Technical Environment
 
@@ -96,19 +96,19 @@ A filtered Wireshark display must not be assumed to represent a sanitised captur
 
 Raw packet captures may contain:
 
-\- Private IP addresses.
+- Private IP addresses.
 
-\- Hardware addresses.
+- Hardware addresses.
 
-\- DNS queries.
+- DNS queries.
 
-\- Application identifiers.
+- Application identifiers.
 
-\- Authentication information.
+- Authentication information.
 
-\- Session-related metadata.
+- Session-related metadata.
 
-\- Sensitive communication content.
+- Sensitive communication content.
 
 Original unsanitised packet captures are excluded from public portfolio distribution.
 
@@ -128,11 +128,11 @@ Display packets containing IPv4 protocol information.
 
 Security application:
 
-\- IPv4 endpoint identification.
+- IPv4 endpoint identification.
 
-\- External communication analysis.
+- External communication analysis.
 
-\- Network traffic investigation.
+- Network traffic investigation.
 
 Limitation:
 
@@ -152,11 +152,11 @@ Display packets containing IPv6 protocol information.
 
 Security application:
 
-\- IPv6 visibility.
+- IPv6 visibility.
 
-\- IPv6 endpoint investigation.
+- IPv6 endpoint investigation.
 
-\- Identification of communication outside IPv4-only monitoring.
+- Identification of communication outside IPv4-only monitoring.
 
 ### NF-003: TCP Traffic
 
@@ -174,11 +174,11 @@ Baseline protocol hierarchy observation: 253 TCP packets.
 
 Security application:
 
-\- Connection analysis.
+- Connection analysis.
 
-\- Service discovery investigation.
+- Service discovery investigation.
 
-\- Transport-layer anomaly investigation.
+- Transport-layer anomaly investigation.
 
 ### NF-004: UDP Traffic
 
@@ -196,13 +196,13 @@ Baseline protocol hierarchy observation: 51 UDP packets.
 
 Security application:
 
-\- DNS investigation.
+- DNS investigation.
 
-\- QUIC investigation.
+- QUIC investigation.
 
-\- UDP service discovery analysis.
+- UDP service discovery analysis.
 
-\- Unclassified UDP traffic investigation.
+- Unclassified UDP traffic investigation.
 
 ### NF-005: TLS Traffic
 
@@ -262,13 +262,13 @@ The selected endpoint represented the highest-volume external IPv4 communication
 
 Security application:
 
-\- Suspicious destination investigation.
+- Suspicious destination investigation.
 
-\- Traffic isolation.
+- Traffic isolation.
 
-\- Communication directionality analysis.
+- Communication directionality analysis.
 
-\- Threat intelligence correlation.
+- Threat intelligence correlation.
 
 ### NF-008: Source IPv4 Address
 
@@ -312,11 +312,11 @@ Isolate one direction of communication between two selected IPv4 endpoints.
 
 Security application:
 
-\- Communication attribution.
+- Communication attribution.
 
-\- Directional traffic analysis.
+- Directional traffic analysis.
 
-\- Incident investigation.
+- Incident investigation.
 
 ## 8. TCP Connection Initiation and Reconnaissance
 
@@ -334,19 +334,19 @@ Identify initial TCP connection initiation packets.
 
 Baseline observations:
 
-\- Six initial SYN packets.
+- Six initial SYN packets.
 
-\- Four distinct external destination addresses.
+- Four distinct external destination addresses.
 
-\- All observed destination ports were TCP port 443.
+- All observed destination ports were TCP port 443.
 
 Security application:
 
-\- Network reconnaissance investigation.
+- Network reconnaissance investigation.
 
-\- Connection initiation analysis.
+- Connection initiation analysis.
 
-\- Potential port-scanning investigation.
+- Potential port-scanning investigation.
 
 Interpretation:
 
@@ -368,11 +368,11 @@ Identify TCP connection acknowledgement responses.
 
 Security application:
 
-\- Connection establishment investigation.
+- Connection establishment investigation.
 
-\- Identification of responding services.
+- Identification of responding services.
 
-\- TCP handshake correlation.
+- TCP handshake correlation.
 
 A laboratory-specific version of this filter was used during the controlled live experiment.
 
@@ -390,13 +390,13 @@ Identify TCP reset packets.
 
 Potential investigative applications:
 
-\- Connection rejection.
+- Connection rejection.
 
-\- Unexpected connection termination.
+- Unexpected connection termination.
 
-\- Service availability investigation.
+- Service availability investigation.
 
-\- Network troubleshooting.
+- Network troubleshooting.
 
 Limitation:
 
@@ -416,9 +416,9 @@ Identify TCP packets requesting connection termination.
 
 Security application:
 
-\- Connection lifecycle analysis.
+- Connection lifecycle analysis.
 
-\- Session termination investigation.
+- Session termination investigation.
 
 ### NF-015: SYN Activity Involving a Selected Endpoint
 
@@ -538,11 +538,11 @@ Display TCP packets containing transport-layer payload.
 
 Security application:
 
-\- Data transfer analysis.
+- Data transfer analysis.
 
-\- Communication volume investigation.
+- Communication volume investigation.
 
-\- Potential exfiltration investigation.
+- Potential exfiltration investigation.
 
 Limitation:
 
@@ -570,11 +570,11 @@ Observed results:
 
 Security application:
 
-\- Traffic asymmetry analysis.
+- Traffic asymmetry analysis.
 
-\- Potential data exfiltration investigation.
+- Potential data exfiltration investigation.
 
-\- Repeated payload structure investigation.
+- Repeated payload structure investigation.
 
 Disposition:
 
@@ -600,11 +600,11 @@ The filter reconstructs the directional investigation using the public external 
 
 Historical outbound observations:
 
-\- 17 payload-bearing packets.
+- 17 payload-bearing packets.
 
-\- 17,947 observed TCP payload bytes.
+- 17,947 observed TCP payload bytes.
 
-\- Two similar payload bursts.
+- Two similar payload bursts.
 
 ### NF-024: Inbound Payload Investigation
 
@@ -624,11 +624,11 @@ Isolate inbound payload-bearing packets within the selected historical stream.
 
 Historical inbound observations:
 
-\- Seven payload-bearing packets.
+- Seven payload-bearing packets.
 
-\- 1,373 observed TCP payload bytes.
+- 1,373 observed TCP payload bytes.
 
-\- TLS 1.2 application data.
+- TLS 1.2 application data.
 
 ### NF-025: Large TCP Segment Payloads
 
@@ -644,9 +644,9 @@ Identify relatively large TCP segment payloads.
 
 Security application:
 
-\- Data transfer investigation.
+- Data transfer investigation.
 
-\- Payload distribution analysis.
+- Payload distribution analysis.
 
 Limitation:
 
@@ -670,15 +670,15 @@ Display packets identified by Wireshark as TCP retransmissions.
 
 Potential causes:
 
-\- Packet loss.
+- Packet loss.
 
-\- Network congestion.
+- Network congestion.
 
-\- Delayed acknowledgements.
+- Delayed acknowledgements.
 
-\- Capture visibility limitations.
+- Capture visibility limitations.
 
-\- Transport-layer recovery.
+- Transport-layer recovery.
 
 Retransmissions were observed during the baseline investigation.
 
@@ -710,11 +710,11 @@ Identify duplicate TCP acknowledgements.
 
 Security application:
 
-\- Transport-layer anomaly investigation.
+- Transport-layer anomaly investigation.
 
-\- Packet loss analysis.
+- Packet loss analysis.
 
-\- Communication troubleshooting.
+- Communication troubleshooting.
 
 ### NF-029: Out-of-Order TCP Segments
 
@@ -792,11 +792,11 @@ Identify packets containing TCP selective acknowledgement options.
 
 Security application:
 
-\- Duplicate-data investigation.
+- Duplicate-data investigation.
 
-\- Transport-layer recovery analysis.
+- Transport-layer recovery analysis.
 
-\- D-SACK investigation.
+- D-SACK investigation.
 
 The practical investigation identified one D-SACK-related observation.
 
@@ -822,19 +822,19 @@ Identify TLS Client Hello messages.
 
 Investigative attributes:
 
-\- Offered TLS versions.
+- Offered TLS versions.
 
-\- Cipher suites.
+- Cipher suites.
 
-\- Server Name Indication.
+- Server Name Indication.
 
-\- Supported groups.
+- Supported groups.
 
-\- Signature algorithms.
+- Signature algorithms.
 
-\- Application-Layer Protocol Negotiation.
+- Application-Layer Protocol Negotiation.
 
-\- TLS fingerprint information.
+- TLS fingerprint information.
 
 ### NF-035: TLS Server Hello
 
@@ -850,11 +850,11 @@ Identify TLS Server Hello messages.
 
 Investigative attributes:
 
-\- Negotiated TLS version.
+- Negotiated TLS version.
 
-\- Selected cipher suite.
+- Selected cipher suite.
 
-\- Selected key exchange parameters.
+- Selected key exchange parameters.
 
 ### NF-036: Client Hello for Selected Endpoint
 
@@ -888,11 +888,11 @@ Identify TLS handshake messages containing Server Name Indication.
 
 Security application:
 
-\- Destination domain identification.
+- Destination domain identification.
 
-\- DNS-to-TLS correlation.
+- DNS-to-TLS correlation.
 
-\- Encrypted traffic investigation.
+- Encrypted traffic investigation.
 
 Limitation:
 
@@ -968,11 +968,11 @@ Identify TLS handshake messages containing a generated JA3 fingerprint.
 
 Security application:
 
-\- TLS client fingerprinting.
+- TLS client fingerprinting.
 
-\- Encrypted traffic clustering.
+- Encrypted traffic clustering.
 
-\- Threat intelligence enrichment.
+- Threat intelligence enrichment.
 
 ### NF-042: Specific JA3 Fingerprint
 
@@ -1040,15 +1040,15 @@ TLS fingerprints are useful behavioural and protocol characteristics.
 
 However:
 
-\- Different applications may share fingerprints.
+- Different applications may share fingerprints.
 
-\- Applications may change fingerprints.
+- Applications may change fingerprints.
 
-\- TLS extension ordering can affect JA3 values.
+- TLS extension ordering can affect JA3 values.
 
-\- A fingerprint match does not independently establish malware identity.
+- A fingerprint match does not independently establish malware identity.
 
-\- A fingerprint match does not establish that two connections originate from the same process.
+- A fingerprint match does not establish that two connections originate from the same process.
 
 No automated TLS fingerprint detection engine was implemented during this project.
 
@@ -1120,11 +1120,11 @@ Baseline protocol hierarchy observation: 4 packets.
 
 Security application:
 
-\- Local service discovery investigation.
+- Local service discovery investigation.
 
-\- Multicast communication analysis.
+- Multicast communication analysis.
 
-\- Local network visibility.
+- Local network visibility.
 
 The observed mDNS activity involved service discovery communications.
 
@@ -1196,9 +1196,9 @@ Observed result: 0 packets.
 
 Security application:
 
-\- DNS-based data transfer investigation.
+- DNS-based data transfer investigation.
 
-\- Potential DNS tunnelling investigation.
+- Potential DNS tunnelling investigation.
 
 Limitation:
 
@@ -1260,11 +1260,11 @@ Identify DNS responses indicating that the queried domain name does not exist.
 
 Security application:
 
-\- Potential domain generation algorithm investigation.
+- Potential domain generation algorithm investigation.
 
-\- Repeated failed resolution investigation.
+- Repeated failed resolution investigation.
 
-\- DNS anomaly analysis.
+- DNS anomaly analysis.
 
 Limitation:
 
@@ -1331,11 +1331,11 @@ Observed timing summary:
 
 Security application:
 
-\- DNS response performance analysis.
+- DNS response performance analysis.
 
-\- Transaction correlation.
+- Transaction correlation.
 
-\- Unusual DNS timing investigation.
+- Unusual DNS timing investigation.
 
 ### NF-061: Elevated DNS Response Time
 
@@ -1383,11 +1383,11 @@ Observed result: 0 packets.
 
 Security application:
 
-\- Potential DNS tunnelling investigation.
+- Potential DNS tunnelling investigation.
 
-\- Unusually long domain name identification.
+- Unusually long domain name identification.
 
-\- Encoded query structure investigation.
+- Encoded query structure investigation.
 
 Limitation:
 
@@ -1451,25 +1451,25 @@ A DNS response containing the selected address preceded a TCP connection and cor
 
 Reliable DNS threat hunting may require analysis of:
 
-\- Query frequency.
+- Query frequency.
 
-\- Domain name length.
+- Domain name length.
 
-\- Label structure.
+- Label structure.
 
-\- Query type distribution.
+- Query type distribution.
 
-\- Response code distribution.
+- Response code distribution.
 
-\- Query entropy.
+- Query entropy.
 
-\- Repeated communication timing.
+- Repeated communication timing.
 
-\- Resolver behaviour.
+- Resolver behaviour.
 
-\- Endpoint process attribution.
+- Endpoint process attribution.
 
-\- External domain reputation.
+- External domain reputation.
 
 No automated DNS tunnelling or domain generation algorithm detector was implemented during this project.
 
@@ -1511,11 +1511,11 @@ Observed result: 3 packets.
 
 Security application:
 
-\- Address mapping investigation.
+- Address mapping investigation.
 
-\- Hardware address consistency analysis.
+- Hardware address consistency analysis.
 
-\- Potential ARP impersonation investigation.
+- Potential ARP impersonation investigation.
 
 ### NF-070: Duplicate Address Indicators
 
@@ -1543,11 +1543,11 @@ Observed result: 0 packets.
 
 Security application:
 
-\- Unexpected address announcement investigation.
+- Unexpected address announcement investigation.
 
-\- Local network mapping changes.
+- Local network mapping changes.
 
-\- Potential ARP manipulation investigation.
+- Potential ARP manipulation investigation.
 
 Limitation:
 
@@ -1587,17 +1587,17 @@ Original workstation hardware addresses have been excluded from this catalogue.
 
 The practical investigation identified:
 
-\- Three ARP requests.
+- Three ARP requests.
 
-\- Three ARP replies.
+- Three ARP replies.
 
-\- One consistent responding workstation hardware address.
+- One consistent responding workstation hardware address.
 
-\- Zero observed conflicting workstation mappings.
+- Zero observed conflicting workstation mappings.
 
-\- Zero duplicate-address indicators.
+- Zero duplicate-address indicators.
 
-\- Zero gratuitous ARP indicators.
+- Zero gratuitous ARP indicators.
 
 No confirmed ARP poisoning was established within the capture scope.
 
@@ -1631,11 +1631,11 @@ Identify UDP communication involving port 443.
 
 Security application:
 
-\- QUIC investigation.
+- QUIC investigation.
 
-\- Encrypted UDP communication analysis.
+- Encrypted UDP communication analysis.
 
-\- Application protocol investigation.
+- Application protocol investigation.
 
 Limitation:
 
@@ -1731,11 +1731,11 @@ Identify TCP segments containing exactly one byte of payload.
 
 Security application:
 
-\- Connection maintenance investigation.
+- Connection maintenance investigation.
 
-\- Duplicate-data analysis.
+- Duplicate-data analysis.
 
-\- Unclassified transport-layer traffic investigation.
+- Unclassified transport-layer traffic investigation.
 
 Limitation:
 
@@ -1779,13 +1779,13 @@ Investigation context:
 
 The initial controlled loopback experiment verified:
 
-\- TCP SYN.
+- TCP SYN.
 
-\- TCP SYN-ACK.
+- TCP SYN-ACK.
 
-\- Final handshake ACK.
+- Final handshake ACK.
 
-\- Graceful connection termination.
+- Graceful connection termination.
 
 The corresponding Windows Filtering Platform investigation identified two security event records representing one logical connection.
 
@@ -2030,55 +2030,55 @@ I/O graphs were not independently validated as an automated detection mechanism 
 
 ## 27. Recommended SOC Investigation Workflow
 
-1\. Establish the capture scope and observation interval.
+1. Establish the capture scope and observation interval.
 
-2\. Examine protocol hierarchy statistics.
+2. Examine protocol hierarchy statistics.
 
-3\. Identify relevant endpoints and conversations.
+3. Identify relevant endpoints and conversations.
 
-4\. Select appropriate display filters.
+4. Select appropriate display filters.
 
-5\. Validate source and destination addresses.
+5. Validate source and destination addresses.
 
-6\. Examine transport-layer connection characteristics.
+6. Examine transport-layer connection characteristics.
 
-7\. Investigate application protocol information.
+7. Investigate application protocol information.
 
-8\. Measure relevant communication timing and volume.
+8. Measure relevant communication timing and volume.
 
-9\. Correlate DNS and encrypted communication metadata.
+9. Correlate DNS and encrypted communication metadata.
 
-10\. Enrich selected indicators with threat intelligence.
+10. Enrich selected indicators with threat intelligence.
 
-11\. Investigate associated endpoint processes.
+11. Investigate associated endpoint processes.
 
-12\. Identify evidence gaps and alternative explanations.
+12. Identify evidence gaps and alternative explanations.
 
-13\. Assign an evidence-based security disposition.
+13. Assign an evidence-based security disposition.
 
-14\. Document findings and preserve authorised evidence.
+14. Document findings and preserve authorised evidence.
 
 ## 28. Filter Validation Requirements
 
 Before using supplementary filters in operational investigations:
 
-\- Confirm compatibility with the installed Wireshark version.
+- Confirm compatibility with the installed Wireshark version.
 
-\- Verify protocol field availability.
+- Verify protocol field availability.
 
-\- Check display filter syntax.
+- Check display filter syntax.
 
-\- Confirm the intended packet selection scope.
+- Confirm the intended packet selection scope.
 
-\- Validate results against known packet examples.
+- Validate results against known packet examples.
 
-\- Account for missing or incomplete packet captures.
+- Account for missing or incomplete packet captures.
 
-\- Review directionality and protocol assumptions.
+- Review directionality and protocol assumptions.
 
-\- Record the observation interval.
+- Record the observation interval.
 
-\- Document the expected and actual results.
+- Document the expected and actual results.
 
 A syntactically valid display filter does not guarantee correct investigative interpretation.
 
@@ -2090,73 +2090,73 @@ Potentially suspicious packet characteristics may have legitimate explanations.
 
 Examples include:
 
-\- Multiple TCP SYN packets during ordinary application activity.
+- Multiple TCP SYN packets during ordinary application activity.
 
-\- Large outbound transfers during cloud synchronisation.
+- Large outbound transfers during cloud synchronisation.
 
-\- Repeated communications during application telemetry.
+- Repeated communications during application telemetry.
 
-\- Long DNS names used by legitimate service providers.
+- Long DNS names used by legitimate service providers.
 
-\- TXT queries supporting email authentication.
+- TXT queries supporting email authentication.
 
-\- TCP retransmissions caused by network conditions.
+- TCP retransmissions caused by network conditions.
 
-\- Gratuitous ARP during legitimate network configuration changes.
+- Gratuitous ARP during legitimate network configuration changes.
 
-\- Encrypted UDP communication involving QUIC.
+- Encrypted UDP communication involving QUIC.
 
-\- Shared TLS fingerprints across unrelated applications.
+- Shared TLS fingerprints across unrelated applications.
 
 Investigative context and corroborating evidence are required before classifying these observations as malicious.
 
 ## 30. Investigation Limitations
 
-\- Display filters depend on available packet visibility.
+- Display filters depend on available packet visibility.
 
-\- Missing handshakes may limit protocol identification.
+- Missing handshakes may limit protocol identification.
 
-\- Encrypted traffic may prevent application content inspection.
+- Encrypted traffic may prevent application content inspection.
 
-\- Capture duration limits behavioural analysis.
+- Capture duration limits behavioural analysis.
 
-\- Packet loss and capture position may affect observations.
+- Packet loss and capture position may affect observations.
 
-\- Wireshark analysis indicators depend on available conversation context.
+- Wireshark analysis indicators depend on available conversation context.
 
-\- TLS fingerprints do not uniquely identify applications.
+- TLS fingerprints do not uniquely identify applications.
 
-\- DNS indicators do not independently establish malicious communication.
+- DNS indicators do not independently establish malicious communication.
 
-\- Network captures do not always provide endpoint process attribution.
+- Network captures do not always provide endpoint process attribution.
 
-\- Port numbers do not independently establish application protocols.
+- Port numbers do not independently establish application protocols.
 
-\- Display filters do not provide persistent detection state.
+- Display filters do not provide persistent detection state.
 
-\- Supplementary filters require independent validation.
+- Supplementary filters require independent validation.
 
-\- No automated DNS, TLS fingerprint or ARP threat detection engine was implemented.
+- No automated DNS, TLS fingerprint or ARP threat detection engine was implemented.
 
-\- Production detection accuracy was not evaluated.
+- Production detection accuracy was not evaluated.
 
 ## 31. Privacy and Evidence Handling
 
 Public portfolio documentation excludes:
 
-\- Original private workstation IP addresses.
+- Original private workstation IP addresses.
 
-\- Original hardware addresses.
+- Original hardware addresses.
 
-\- Personal filesystem paths.
+- Personal filesystem paths.
 
-\- User account identifiers.
+- User account identifiers.
 
-\- Original candidate QUIC connection identifiers.
+- Original candidate QUIC connection identifiers.
 
-\- Unsanitised packet captures.
+- Unsanitised packet captures.
 
-\- Unreviewed security event exports.
+- Unreviewed security event exports.
 
 Public external infrastructure addresses and local loopback addresses are retained where necessary to explain the documented investigations.
 
@@ -2184,45 +2184,45 @@ They were not independently rechecked during preparation of this catalogue.
 
 The practical investigations demonstrated experience in:
 
-\- Wireshark display filter construction.
+- Wireshark display filter construction.
 
-\- Network protocol analysis.
+- Network protocol analysis.
 
-\- TCP connection investigation.
+- TCP connection investigation.
 
-\- TCP handshake validation.
+- TCP handshake validation.
 
-\- Network reconnaissance investigation.
+- Network reconnaissance investigation.
 
-\- Transport-layer anomaly analysis.
+- Transport-layer anomaly analysis.
 
-\- TCP stream investigation.
+- TCP stream investigation.
 
-\- Traffic directionality analysis.
+- Traffic directionality analysis.
 
-\- Potential data exfiltration investigation.
+- Potential data exfiltration investigation.
 
-\- TLS handshake inspection.
+- TLS handshake inspection.
 
-\- JA3 and JA4 fingerprint analysis.
+- JA3 and JA4 fingerprint analysis.
 
-\- DNS transaction correlation.
+- DNS transaction correlation.
 
-\- DNS response timing analysis.
+- DNS response timing analysis.
 
-\- DNS threat hunting.
+- DNS threat hunting.
 
-\- ARP mapping consistency investigation.
+- ARP mapping consistency investigation.
 
-\- Unclassified UDP traffic analysis.
+- Unclassified UDP traffic analysis.
 
-\- Probable QUIC identification.
+- Probable QUIC identification.
 
-\- Packet-level detection validation.
+- Packet-level detection validation.
 
-\- Security telemetry correlation.
+- Security telemetry correlation.
 
-\- Evidence-based SOC alert triage.
+- Evidence-based SOC alert triage.
 
 These competencies were demonstrated within an independent cybersecurity laboratory environment.
 
@@ -2261,7 +2261,7 @@ Controlled live packet validation: PASS.
 
 Confirmed malicious activity: None established within the investigation scope.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 

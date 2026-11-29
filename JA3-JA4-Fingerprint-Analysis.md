@@ -16,21 +16,21 @@ No confirmed malicious activity was established through the fingerprinting inves
 
 ## 2. Investigation Objectives
 
-\- Understand TLS client fingerprinting methodologies.
+- Understand TLS client fingerprinting methodologies.
 
-\- Extract JA3 and JA4 fingerprints using Wireshark.
+- Extract JA3 and JA4 fingerprints using Wireshark.
 
-\- Compare TLS Client Hello characteristics.
+- Compare TLS Client Hello characteristics.
 
-\- Investigate fingerprint variation across network connections.
+- Investigate fingerprint variation across network connections.
 
-\- Evaluate the influence of TLS extension ordering.
+- Evaluate the influence of TLS extension ordering.
 
-\- Examine the usefulness of fingerprint-based correlation.
+- Examine the usefulness of fingerprint-based correlation.
 
-\- Identify limitations associated with fingerprint-based attribution.
+- Identify limitations associated with fingerprint-based attribution.
 
-\- Establish potential applications for SOC monitoring and threat hunting.
+- Establish potential applications for SOC monitoring and threat hunting.
 
 ## 3. Technical Environment
 
@@ -54,17 +54,17 @@ Fingerprinting can provide investigative context even when application payloads 
 
 Potential security operations applications include:
 
-\- Identifying unusual TLS client configurations.
+- Identifying unusual TLS client configurations.
 
-\- Correlating related encrypted communications.
+- Correlating related encrypted communications.
 
-\- Supporting malware communication investigations.
+- Supporting malware communication investigations.
 
-\- Enriching network security alerts.
+- Enriching network security alerts.
 
-\- Establishing application communication baselines.
+- Establishing application communication baselines.
 
-\- Identifying changes in observed client behaviour.
+- Identifying changes in observed client behaviour.
 
 TLS fingerprints describe protocol characteristics rather than definitive application identities.
 
@@ -76,15 +76,15 @@ JA3 generates a client fingerprint from selected TLS Client Hello attributes.
 
 The standard JA3 fingerprint incorporates:
 
-1\. TLS Client Hello version.
+1. TLS Client Hello version.
 
-2\. Advertised cipher suites.
+2. Advertised cipher suites.
 
-3\. TLS extension identifiers.
+3. TLS extension identifiers.
 
-4\. Supported cryptographic groups.
+4. Supported cryptographic groups.
 
-5\. Elliptic curve point formats.
+5. Elliptic curve point formats.
 
 These values are combined into a structured fingerprint string.
 
@@ -110,23 +110,23 @@ Its structured representation incorporates observable TLS characteristics and no
 
 Relevant attributes include:
 
-\- Transport protocol.
+- Transport protocol.
 
-\- Highest advertised TLS version.
+- Highest advertised TLS version.
 
-\- Server Name Indication classification.
+- Server Name Indication classification.
 
-\- Cipher suite count.
+- Cipher suite count.
 
-\- TLS extension count.
+- TLS extension count.
 
-\- Application-Layer Protocol Negotiation information.
+- Application-Layer Protocol Negotiation information.
 
-\- Normalised cipher suite identifiers.
+- Normalised cipher suite identifiers.
 
-\- Normalised extension identifiers.
+- Normalised extension identifiers.
 
-\- Signature algorithm information.
+- Signature algorithm information.
 
 JA4 reduces sensitivity to selected ordering differences by sorting relevant cipher suite and extension identifiers before generating fingerprint components.
 
@@ -398,21 +398,21 @@ These use cases represent potential operational applications rather than impleme
 
 A contextual TLS fingerprint investigation could evaluate the following attributes:
 
-\- Previously unseen TLS fingerprint.
+- Previously unseen TLS fingerprint.
 
-\- Destination IP reputation.
+- Destination IP reputation.
 
-\- Destination domain reputation.
+- Destination domain reputation.
 
-\- Process identity and executable signature.
+- Process identity and executable signature.
 
-\- Connection frequency.
+- Connection frequency.
 
-\- Outbound traffic volume.
+- Outbound traffic volume.
 
-\- Repeated communication intervals.
+- Repeated communication intervals.
 
-\- Existing endpoint security alerts.
+- Existing endpoint security alerts.
 
 A fingerprint match or mismatch should not independently trigger a confirmed malware classification.
 
@@ -457,49 +457,49 @@ Original packet captures and unsanitised screenshots are excluded from public di
 
 ## 20. Investigation Limitations
 
-\- The fingerprint comparison involved only three selected Client Hello messages.
+- The fingerprint comparison involved only three selected Client Hello messages.
 
-\- The original baseline covered approximately 42 seconds.
+- The original baseline covered approximately 42 seconds.
 
-\- TLS fingerprints do not uniquely identify applications.
+- TLS fingerprints do not uniquely identify applications.
 
-\- Different applications may use the same TLS libraries.
+- Different applications may use the same TLS libraries.
 
-\- Software updates may change fingerprint characteristics.
+- Software updates may change fingerprint characteristics.
 
-\- Fingerprints may be deliberately manipulated or imitated.
+- Fingerprints may be deliberately manipulated or imitated.
 
-\- Historical process attribution was incomplete.
+- Historical process attribution was incomplete.
 
-\- Encrypted application payloads were not decrypted.
+- Encrypted application payloads were not decrypted.
 
-\- JA3S analysis was not performed.
+- JA3S analysis was not performed.
 
-\- No confirmed malware traffic sample was used for fingerprint validation.
+- No confirmed malware traffic sample was used for fingerprint validation.
 
-\- No automated JA3 or JA4 detection engine was implemented.
+- No automated JA3 or JA4 detection engine was implemented.
 
-\- Production fingerprint detection performance was not evaluated.
+- Production fingerprint detection performance was not evaluated.
 
 ## 21. Recommendations
 
-1\. Establish longer-duration TLS fingerprint baselines.
+1. Establish longer-duration TLS fingerprint baselines.
 
-2\. Correlate fingerprints with process-level network telemetry.
+2. Correlate fingerprints with process-level network telemetry.
 
-3\. Combine JA3 and JA4 with destination reputation and behavioural indicators.
+3. Combine JA3 and JA4 with destination reputation and behavioural indicators.
 
-4\. Investigate previously unseen fingerprints within their operational context.
+4. Investigate previously unseen fingerprints within their operational context.
 
-5\. Evaluate fingerprint changes following legitimate application updates.
+5. Evaluate fingerprint changes following legitimate application updates.
 
-6\. Introduce contextual fingerprint enrichment into future detection workflows.
+6. Introduce contextual fingerprint enrichment into future detection workflows.
 
-7\. Evaluate server-side fingerprinting techniques in a separate authorised investigation.
+7. Evaluate server-side fingerprinting techniques in a separate authorised investigation.
 
-8\. Avoid relying exclusively on fingerprint matches for incident classification.
+8. Avoid relying exclusively on fingerprint matches for incident classification.
 
-9\. Maintain privacy-aware handling of TLS handshake metadata.
+9. Maintain privacy-aware handling of TLS handshake metadata.
 
 ## 22. Conclusion
 
@@ -523,7 +523,7 @@ TLS extension ordering comparison: PASS.
 
 Confirmed malicious activity: None established within investigation scope.
 
-\---
+---
 
 Independent Cybersecurity Portfolio Project | November 2026
 
